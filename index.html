@@ -976,6 +976,8 @@ footer { background: #0f1117; color: var(--gray-300); padding: 60px 0 24px; }
           <label>Brief Description</label>
           <textarea name="message" rows="2" placeholder="What's wrong with it?"></textarea>
         </div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true">
+        <input type="hidden" name="market" value="Columbus">
         <button type="submit" class="btn-primary">Request Service →</button>
         <div class="form-msg" id="formMsg" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.7);z-index:9999;align-items:center;justify-content:center;"><div style="background:#fff;border-radius:16px;padding:2.5rem;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.3)"><div style="font-size:48px;margin-bottom:1rem">✅</div><div style="font-size:13px;font-weight:700;letter-spacing:3px;color:#e30713;text-transform:uppercase;margin-bottom:8px">Appointment Confirmed</div><h3 style="font-size:22px;font-weight:800;color:#1a3c6e;margin-bottom:0.75rem">Your Request Has Been Received!</h3><p style="font-size:15px;color:#555;line-height:1.7">Thank you! Our team will contact you within <strong>2 minutes</strong>.</p><button onclick="document.getElementById('formMsg').classList.remove('active')" style="margin-top:1.5rem;background:#e30713;color:#fff;border:none;padding:12px 28px;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer">Close</button></div></div>
       </form>
@@ -1739,11 +1741,19 @@ document.getElementById('bookForm').addEventListener('submit', async (e) => {
   const data = new FormData(form);
   const msg = document.getElementById('formMsg');
   try {
-    const response = await fetch('https://formspree.io/f/mqejlbeq', {
+    // Bookings go straight to the Proliance CRM; Formspree is only a fallback if the CRM can't be reached.
+    let response = await fetch('https://www.hub-proliance.com/api/public/landing-booking', {
       method: 'POST',
       body: data,
       headers: { 'Accept': 'application/json' }
-    });
+    }).catch(() => null);
+    if (!response || !response.ok) {
+      response = await fetch('https://formspree.io/f/mqejlbeq', {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+    }
     if (response.ok) {
       msg.classList.add('active');
       form.reset();
