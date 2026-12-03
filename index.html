@@ -928,7 +928,7 @@ footer { background: #0f1117; color: var(--gray-300); padding: 60px 0 24px; }
   <div class="container hero-grid">
     <div>
       <div class="hero-tag">⚡ Trusted by <span class="count-up" data-target="12000" data-comma="1" data-suffix="+">12,000+</span> Columbus Homes</div>
-      <h1>Your Appliance Broke?<br><span class="accent">Same &amp; Next-Day Service</span> — Call 7 AM–7 PM</h1>
+      <h1>Your Appliance Broke?<br><span class="accent" id="heroAccent">Same-Day Service</span><br><span id="heroCall" style="font-size:.62em;display:inline-block;margin-top:.35em">📞 Call Before 3 PM — Same-Day Service</span></h1>
       <p class="lead">All appliance brands in Columbus — 15+ years of experience</p>
       <div class="free-diag-badge">
         <span class="diag-icon">✓</span>
@@ -1924,6 +1924,21 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e)
     }, 250);
   });
   input.addEventListener('blur', function () { setTimeout(hide, 150); });
+})();
+</script>
+<script>
+/* Hero message follows the Google Ads schedule (New York time): 7 AM–3 PM same-day ad, 3–7 PM $25-off ad, otherwise book online. */
+(function(){
+  function et(){try{var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',hourCycle:'h23',weekday:'short'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value;});return {h:parseInt(p.hour,10)%24,sun:p.weekday==='Sun'};}catch(e){var d=new Date();return {h:d.getHours(),sun:d.getDay()===0};}}
+  function render(){
+    var t=et(),slot=t.sun?'off':(t.h>=7&&t.h<15)?'day':(t.h>=15&&t.h<19)?'eve':'off';
+    var a=document.getElementById('heroAccent'),c=document.getElementById('heroCall'),r=document.getElementById('heroResp');
+    var accent={day:'Same-Day Service',eve:'$25 Off Your Repair',off:'Next-Day Service'}[slot];
+    var call={day:'📞 Call Before 3 PM — Same-Day Service',eve:'📞 Call Before 7 PM — Get $25 Off',off:'📅 Book Online Now — We Call You at 7 AM'}[slot];
+    if(a)a.textContent=accent; if(c)c.innerHTML=call;
+    if(r)r.textContent=slot==='off'?'Book online — we call you at 7 AM 📅':'We respond within minutes ⚡';
+  }
+  render();setInterval(render,60000);
 })();
 </script>
 </body>
