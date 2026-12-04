@@ -888,12 +888,12 @@ footer { background: #0f1117; color: var(--gray-300); padding: 60px 0 24px; }
 </style>
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18185127951"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18560392892"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'AW-18185127951');
+  gtag('config', 'AW-18560392892');
 </script>
 
 </head>
@@ -1780,6 +1780,9 @@ document.getElementById('bookForm').addEventListener('submit', async (e) => {
       });
     }
     if (response.ok) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', { 'send_to': 'AW-18560392892/wb06CL_vxrMdELy9pJJF', 'value': 50.0, 'currency': 'USD' });
+      }
       msg.classList.add('active');
       form.reset();
       setTimeout(() => msg.classList.remove('active'), 4000);
@@ -1940,6 +1943,15 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e)
   }
   render();setInterval(render,60000);
 })();
+</script>
+<!-- Google Ads: click-to-call conversion (same account as the Cincinnati site: 412-666-0996) -->
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (a && typeof gtag === 'function') {
+      gtag('event', 'conversion', {'send_to': 'AW-18560392892/1Od0COST2LMdELy9pJJF'});
+    }
+  }, true);
 </script>
 </body>
 </html>
