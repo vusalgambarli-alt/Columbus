@@ -1,0 +1,59 @@
+<form id="bookForm" action="https://formspree.io/f/mqejlbeq" method="POST">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" required placeholder="John Smith" name="name">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" required placeholder="(614) 555-0123" name="phone">
+        </div>
+        <div class="form-group">
+          <label>Email <span style="font-weight:400;opacity:.7">(optional — for your confirmation)</span></label>
+          <input type="email" placeholder="you@example.com" name="email" autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label>Service Address</label>
+          <div style="position:relative"><input type="text" required placeholder="Start typing your street address…" name="address" id="addrInput" autocomplete="off"><div id="addrList" style="display:none;position:absolute;left:0;right:0;top:100%;z-index:50;background:#fff;border:1px solid #e5e7eb;border-radius:8px;margin-top:4px;box-shadow:0 10px 30px rgba(0,0,0,.15);overflow:hidden"></div></div>
+        </div>
+        <div class="form-group">
+          <label>Appliance Type</label>
+          <select name="service" required>
+            <option value="">Select an appliance...</option>
+            <option>Refrigerator</option>
+            <option>Washer</option>
+            <option>Dryer</option>
+            <option>Dishwasher</option>
+            <option>Oven / Range</option>
+            <option>Microwave</option>
+            <option>Freezer</option>
+            <option>Garbage Disposal</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Preferred Date</label>
+            <input type="date" id="prefDate" name="preferred_date" required>
+          </div>
+          <div class="form-group">
+            <label>Time Window</label>
+            <select name="time_window" id="timeWindow" required>
+              <option value="">Select a window...</option>
+              <option data-h="8">8:00 AM – 10:00 AM</option>
+              <option data-h="10">10:00 AM – 12:00 PM</option>
+              <option data-h="12">12:00 PM – 2:00 PM</option>
+              <option data-h="14">2:00 PM – 4:00 PM</option>
+              <option data-h="16">4:00 PM – 6:00 PM</option>
+              <option data-h="18">6:00 PM – 8:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Brief Description</label>
+          <textarea name="message" rows="2" placeholder="What's wrong with it?"></textarea>
+        </div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true">
+        <input type="hidden" name="market" value="Columbus">
+        <button type="submit" class="btn-primary">Request Service →</button>
+        <div class="form-msg" id="formMsg" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.7);z-index:9999;align-items:center;justify-content:center;"><div style="background:#fff;border-radius:16px;padding:2.5rem;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.3)"><div style="font-size:48px;margin-bottom:1rem">✅</div><div style="font-size:13px;font-weight:700;letter-spacing:3px;color:#e30713;text-transform:uppercase;margin-bottom:8px">Appointment Confirmed</div><h3 style="font-size:22px;font-weight:800;color:#1a3c6e;margin-bottom:0.75rem">Your Request Has Been Received!</h3><p style="font-size:15px;color:#555;line-height:1.7">Thank you! Our team will contact you within <strong>2 minutes</strong>.</p><button onclick="document.getElementById('formMsg').classList.remove('active')" style="margin-top:1.5rem;background:#e30713;color:#fff;border:none;padding:12px 28px;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer">Close</button></div></div>
+      </form>
