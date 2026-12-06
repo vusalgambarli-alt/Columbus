@@ -140,6 +140,78 @@ CITIES = [
   body='Clintonville\'s older homes often have basement laundry and long dryer vent runs. We repair washers, dryers, refrigerators, dishwashers and ovens throughout the neighborhood.'),
  dict(slug='german-village-columbus', name='German Village', county='Columbus, Franklin County', zips='43206', near=['Brewery District','Merion Village','Schumacher Place','Downtown Columbus'],
   body='German Village\'s historic brick homes have tight spaces and built-in appliances. Our technicians work carefully in older homes and repair every major brand.'),
+ dict(slug='columbus-oh', name='Columbus', county='Franklin County', zips='43201, 43202, 43204, 43206, 43209, 43211, 43213, 43214, 43215, 43219, 43220, 43224, 43227, 43228, 43229, 43231, 43232, 43235', near=['Bexley','Grandview Heights','Upper Arlington','Whitehall'],
+  body='Columbus is our home base. Our technicians work in every part of the city, from downtown apartments and condos to single-family homes on the north, east, south and west sides.'),
+ dict(slug='canal-winchester-oh', name='Canal Winchester', county='Franklin and Fairfield counties', zips='43110', near=['Groveport','Pickerington','Brice','Columbus'],
+  body='We repair appliances in Canal Winchester, from homes near the historic downtown to the newer subdivisions around it.'),
+ dict(slug='grandview-heights-oh', name='Grandview Heights', county='Franklin County', zips='43212', near=['Upper Arlington','Marble Cliff','Short North','Valleyview'],
+  body='Grandview Heights has many older homes with compact kitchens and basement laundry rooms. Our technicians repair every major brand there.'),
+ dict(slug='whitehall-oh', name='Whitehall', county='Franklin County', zips='43213', near=['Bexley','Reynoldsburg','Gahanna','Columbus'],
+  body='Whitehall homeowners and renters call us for washers, dryers, refrigerators and ranges that need a fast, honest repair.'),
+ dict(slug='groveport-oh', name='Groveport', county='Franklin County', zips='43125', near=['Canal Winchester','Obetz','Lockbourne','Columbus'],
+  body='We cover Groveport and Madison Township for refrigerator, washer, dryer, dishwasher and oven repair.'),
+ dict(slug='short-north-columbus', name='Short North', county='Columbus, Franklin County', zips='43201, 43215', near=['Victorian Village','Italian Village','Franklinton','Grandview Heights'],
+  body='Short North condos, lofts and townhomes often have stacked laundry and compact built-in appliances. We know how to work in tight spaces.'),
+ dict(slug='victorian-village-columbus', name='Victorian Village', county='Columbus, Franklin County', zips='43201, 43215', near=['Short North','Italian Village','Grandview Heights','Franklinton'],
+  body='Victorian Village homes are historic, and many have updated kitchens inside old walls. We repair both older appliances and the newest models.'),
+ dict(slug='italian-village-columbus', name='Italian Village', county='Columbus, Franklin County', zips='43201, 43215', near=['Short North','Victorian Village','Clintonville','German Village'],
+  body='We repair appliances in Italian Village rowhouses, renovated homes and new townhomes, including stacked washer-dryer units.'),
+ dict(slug='polaris-columbus', name='Polaris', county='Columbus and Delaware County', zips='43240, 43082', near=['Westerville','Lewis Center','Worthington','Powell'],
+  body='The Polaris area has many newer homes and apartments with high-efficiency laundry and French-door refrigerators. We repair them all.'),
+ dict(slug='easton-columbus', name='Easton', county='Columbus, Franklin County', zips='43219', near=['Gahanna','New Albany','Westerville','Columbus'],
+  body='We serve homes and condos around Easton on the northeast side of Columbus with same-day appliance repair.'),
+ dict(slug='blacklick-oh', name='Blacklick', county='Franklin and Licking counties', zips='43004', near=['Reynoldsburg','Gahanna','New Albany','Pataskala'],
+  body='Blacklick homeowners call us for refrigerators that stopped cooling, washers that won\'t drain and dryers that won\'t heat.'),
+ dict(slug='galloway-oh', name='Galloway', county='Franklin County', zips='43119', near=['Hilliard','Grove City','West Jefferson','Columbus'],
+  body='We cover Galloway and Prairie Township on the west side of Columbus for every major appliance and brand.'),
+ dict(slug='franklinton-columbus', name='Franklinton', county='Columbus, Franklin County', zips='43215, 43222', near=['Short North','Grandview Heights','Valleyview','Victorian Village'],
+  body='Franklinton is changing fast, with new apartments next to older homes. We repair appliances in both.'),
+ dict(slug='marble-cliff-oh', name='Marble Cliff', county='Franklin County', zips='43212', near=['Grandview Heights','Upper Arlington','Columbus'],
+  body='Marble Cliff is a small village, and its homeowners get the same fast service as the rest of Greater Columbus.'),
+ dict(slug='minerva-park-oh', name='Minerva Park', county='Franklin County', zips='43231', near=['Westerville','Gahanna','Columbus'],
+  body='We repair refrigerators, washers, dryers, dishwashers and ovens in Minerva Park homes.'),
+ dict(slug='lewis-center-oh', name='Lewis Center', county='Delaware County', zips='43035', near=['Powell','Westerville','Polaris','Delaware'],
+  body='Lewis Center has many newer family homes with busy laundry rooms and kitchens. We repair every major brand there.'),
+ dict(slug='delaware-oh', name='Delaware', county='Delaware County', zips='43015', near=['Powell','Lewis Center','Sunbury','Galena'],
+  body='We serve the city of Delaware, from older homes near downtown to newer neighborhoods on the edges of town.'),
+ dict(slug='sunbury-oh', name='Sunbury', county='Delaware County', zips='43074', near=['Galena','Johnstown','Delaware','Westerville'],
+  body='Sunbury and Berkshire Township homeowners call us for refrigerator, washer, dryer, dishwasher and oven repair.'),
+ dict(slug='galena-oh', name='Galena', county='Delaware County', zips='43021', near=['Sunbury','Westerville','Lewis Center','Delaware'],
+  body='We cover Galena and the surrounding area of Delaware County for every major household appliance.'),
+ dict(slug='johnstown-oh', name='Johnstown', county='Licking County', zips='43031', near=['New Albany','Sunbury','Pataskala'],
+  body='We repair appliances in Johnstown and the surrounding part of Licking County.'),
+ dict(slug='pataskala-oh', name='Pataskala', county='Licking County', zips='43062', near=['Etna','Blacklick','Johnstown','Reynoldsburg'],
+  body='Pataskala homeowners count on us for washers, dryers, refrigerators, dishwashers and ranges.'),
+ dict(slug='etna-oh', name='Etna', county='Licking County', zips='', near=['Pataskala','Reynoldsburg','Blacklick'],
+  body='We cover Etna Township for refrigerator, washer, dryer, dishwasher and oven repair.'),
+ dict(slug='plain-city-oh', name='Plain City', county='Madison and Union counties', zips='43064', near=['Dublin','Marysville','Hilliard'],
+  body='Plain City homes, from farmhouses to new subdivisions, get the same fast appliance repair as the rest of Central Ohio.'),
+ dict(slug='marysville-oh', name='Marysville', county='Union County', zips='43040', near=['Plain City','Dublin','Delaware'],
+  body='We repair appliances across Marysville and the surrounding part of Union County.'),
+ dict(slug='london-oh', name='London', county='Madison County', zips='43140', near=['West Jefferson','Mount Sterling','Plain City'],
+  body='We serve London, the Madison County seat, for every major household appliance and brand.'),
+ dict(slug='obetz-oh', name='Obetz', county='Franklin County', zips='43207', near=['Groveport','Lockbourne','Columbus','Canal Winchester'],
+  body='Obetz homeowners call us for refrigerators, washers, dryers and ranges that need a reliable repair.'),
+ dict(slug='lockbourne-oh', name='Lockbourne', county='Franklin and Pickaway counties', zips='43137', near=['Obetz','Groveport','Ashville'],
+  body='We cover Lockbourne and the surrounding area south of Columbus.'),
+ dict(slug='harrisburg-oh', name='Harrisburg', county='Franklin County', zips='43126', near=['Grove City','Commercial Point','Mount Sterling'],
+  body='We repair appliances in Harrisburg and southwest Franklin County.'),
+ dict(slug='commercial-point-oh', name='Commercial Point', county='Pickaway County', zips='43116', near=['Grove City','Harrisburg','Ashville'],
+  body='Commercial Point has many newer homes, and we repair their refrigerators, laundry pairs, dishwashers and ranges.'),
+ dict(slug='ashville-oh', name='Ashville', county='Pickaway County', zips='43103', near=['Lockbourne','Circleville','Commercial Point'],
+  body='We serve Ashville and the northern part of Pickaway County.'),
+ dict(slug='circleville-oh', name='Circleville', county='Pickaway County', zips='43113', near=['Ashville','Commercial Point'],
+  body='We repair appliances in Circleville, the Pickaway County seat, and nearby communities.'),
+ dict(slug='mount-sterling-oh', name='Mount Sterling', county='Madison County', zips='43143', near=['London','Harrisburg'],
+  body='We cover Mount Sterling and southern Madison County for every major appliance.'),
+ dict(slug='west-jefferson-oh', name='West Jefferson', county='Madison County', zips='43162', near=['Galloway','London','Hilliard'],
+  body='West Jefferson homeowners call us for washers, dryers, refrigerators, dishwashers and ovens.'),
+ dict(slug='riverlea-oh', name='Riverlea', county='Franklin County', zips='43085', near=['Worthington','Clintonville','Columbus'],
+  body='Riverlea is a small village next to Worthington, and its homeowners get the same fast service as the rest of Greater Columbus.'),
+ dict(slug='brice-oh', name='Brice', county='Franklin County', zips='43109', near=['Reynoldsburg','Canal Winchester','Pickerington','Columbus'],
+  body='We cover Brice and the nearby east side of Columbus for every major appliance and brand.'),
+ dict(slug='valleyview-oh', name='Valleyview', county='Franklin County', zips='43204', near=['Franklinton','Grandview Heights','Columbus'],
+  body='We repair appliances in Valleyview and the nearby west side of Columbus.'),
 ]
 
 GTAG = '''<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18560392892"></script>
@@ -318,7 +390,7 @@ for c in CITIES:
     body = f'''<section><div class="container">
 <h2>Appliance repair in {e(c["name"])}, OH</h2>
 <p>{e(c["body"])}</p>
-<p>We serve all of {e(c["name"])} ({e(c["county"])}), ZIP code{'s' if ',' in c['zips'] else ''} {e(c["zips"])}, plus nearby {e(", ".join(c["near"]))}. Call before 3 PM for same-day service, or book online any time and we\'ll call you to confirm.</p>
+<p>We serve all of {e(c["name"])} ({e(c["county"])}){(', ZIP code'+('s' if ',' in c['zips'] else '')+' '+e(c['zips'])) if c['zips'] else ''}, plus nearby {e(", ".join(c["near"]))}. Call before 3 PM for same-day service, or book online any time and we\'ll call you to confirm.</p>
 <p>The diagnostic visit is $99 and is waived when you go ahead with the repair. You get a flat-rate price before work begins, and every repair has a 90-day workmanship warranty.</p>
 </div></section>
 <section class="alt"><div class="container">
@@ -333,7 +405,7 @@ for c in CITIES:
 </div></section>'''
     p = f'/areas/{c["slug"]}/'
     svc_ld = {"@context":"https://schema.org","@type":"Service","serviceType":"Appliance Repair","name":f'Appliance Repair in {c["name"]}, OH',"provider":{"@id":BUSINESS_ID},"areaServed":{"@type":"Place","name":f'{c["name"]}, OH'},"url":SITE+p}
-    paths.append(page(p, f'Appliance Repair {c["name"]}, OH | Same-Day Service', f'Appliance repair in {c["name"]}, OH ({c["zips"]}). Refrigerator, washer, dryer, dishwasher and oven repair. $99 diagnostic waived with repair. Call {PHONE}.',
+    paths.append(page(p, (f'Appliance Repair {c["name"]}, Columbus OH' if c['slug'].endswith('-columbus') else f'Appliance Repair {c["name"]}, OH')+' | Same-Day Service', f'Appliance repair in {c["name"]}, OH{(' ('+c["zips"]+')') if c['zips'] and len(c['zips'])<30 else ''}. Refrigerator, washer, dryer, dishwasher and oven repair. $99 diagnostic waived with repair. Call {PHONE}.',
         f'Appliance Repair in <span class="accent">{e(c["name"])}, OH</span>', f'Same-day refrigerator, washer, dryer, dishwasher and oven repair in {c["name"]} and nearby.', body, [H,('Service Areas','/areas/'),(c['name'],p)], [svc_ld]))
 
 # hub pages
@@ -342,8 +414,7 @@ body = f'''<section><div class="container">
 <h2>Areas we serve</h2>
 <p>Our technicians cover Columbus and the surrounding suburbs in Franklin, Delaware, Fairfield and Licking counties.</p>
 {links_block("Area pages", city_links)}
-<h3 style="margin-top:22px">Also serving</h3>
-<p>{e(", ".join(a for a in ALL_AREAS if a not in [c["name"] for c in CITIES]))}.</p>
+{('<h3 style="margin-top:22px">Also serving</h3><p>'+e(", ".join(_rest))+'.</p>') if (_rest:=[a for a in ALL_AREAS if a not in [c["name"] for c in CITIES]]) else ''}
 {links_block("Services", svc_links)}
 </div></section>'''
 paths.append(page('/areas/', 'Service Areas | Columbus Appliance Repair', f'Appliance repair across Greater Columbus: Dublin, Westerville, Hilliard, Upper Arlington, Gahanna and 40+ more communities. Call {PHONE}.',
