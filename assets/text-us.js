@@ -202,3 +202,6 @@
     });
   });
 })();
+
+/* Company holidays (Proliance CRM → Dashboard → Holidays): "We're closed …" bar before / on a holiday, and closed days refused in the booking date field. */
+(function () { if (document.querySelector('script[data-pl-holidays]')) return; var s = document.createElement('script'); s.src = 'https://www.hub-proliance.com/holiday-banner.js'; s.defer = true; s.setAttribute('data-pl-holidays', '1'); document.head.appendChild(s); })();
