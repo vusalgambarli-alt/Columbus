@@ -23,7 +23,9 @@
    "cover": true,
    "caption": "The customer's LG dishwasher, photographed by our technician on site.",
    "card_alt": "LG dishwasher repaired in Columbus, OH",
-   "crm_attachment": "e37f0b20-e3bf-47e1-9538-e27171e34c4a"
+   "crm_attachment": "e37f0b20-e3bf-47e1-9538-e27171e34c4a",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": true,
