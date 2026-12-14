@@ -40,6 +40,7 @@ def process(raw, blur):
 
 
 changed = False
+os.makedirs('blog/img', exist_ok=True)
 for f in sorted(glob.glob('blog/posts/*.json')):
     post = json.load(open(f, encoding='utf8'))
     dirty = False
