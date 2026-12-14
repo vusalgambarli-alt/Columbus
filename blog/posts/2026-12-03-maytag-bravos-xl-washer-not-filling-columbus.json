@@ -1,0 +1,64 @@
+{
+ "ref": "2ea8a94b6b07d89e156592c435d1c8248fadfccba574fbfbc5b8db58359e6794",
+ "zip": "43212",
+ "city": "Columbus",
+ "desc": "A Columbus homeowner's Maytag Bravos XL top-load washer would not take in any water. Our technician found a failed water inlet valve and replaced it.",
+ "slug": "maytag-bravos-xl-washer-not-filling-columbus",
+ "brand": "Maytag",
+ "model": "",
+ "short": "Maytag Bravos XL washer not filling",
+ "title": "Maytag Bravos XL Washer Not Filling With Water (Columbus, OH)",
+ "photos": [
+  {
+   "alt": "White Maytag Bravos XL top-load washer with a glass lid in a Columbus, Ohio laundry room",
+   "file": "maytag-bravos-xl-washer-columbus.webp",
+   "cover": true,
+   "caption": "The customer's Maytag Bravos XL washer, photographed by our technician on site.",
+   "card_alt": "Maytag Bravos XL washer repaired in Columbus, OH",
+   "crm_attachment": "8daa3454-1ac2-42c9-9f9a-208401dd0877"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Columbus called us because their Maytag top-load washer was not cycling through any water. With no water coming into the tub, the washer could not wash, rinse or finish a load.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The washer was a <strong>Maytag Bravos XL</strong> top-load washer with a glass lid, the large-capacity, high-efficiency line that cleans with a low-profile impeller instead of a tall agitator.</p>"
+  },
+  {
+   "h": "How a top-load washer fills",
+   "html": "<p>It helps to know what normally happens at the start of a cycle. On a high-efficiency top-loader like the Bravos XL, the washer usually senses the load first, then opens the water valve and adds only as much water as it needs. Everything that follows, from washing to rinsing to the final spin, depends on that fill step. If no water arrives, the washer may pause, try again, stop with an error, or simply sit there, which is why a fill problem can look like the whole washer has stopped working.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the problem to the <strong>water inlet valve</strong>. This valve sits at the back of the washer where the hot and cold hoses connect. When the control calls for water, it sends power to small solenoids on the valve, which open and let water flow into the tub. If a solenoid fails or the valve sticks shut, the washer gets little or no water, even though the house water supply is fine.</p><p>A valve failure is not something you can see from the outside. The hoses look normal and the faucets are on, but the valve stays closed when the washer asks for water.</p><p>The correct valve was ordered for this washer, and we came back to install it.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>On the return visit we replaced the water inlet valve. The job was completed and the customer signed off on the repair.</p>"
+  },
+  {
+   "h": "Signs of a failing water inlet valve",
+   "html": "<ul class=\"list\">\n<li>The washer starts a cycle, but no water or only a trickle comes in</li>\n<li>Only hot or only cold water fills, so the wash temperature is wrong</li>\n<li>The washer takes much longer than usual to fill</li>\n<li>Humming at the back of the washer with no water flowing</li>\n<li>The opposite problem: water keeps trickling into the tub when the washer is off</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>Usually, yes. An inlet valve is a moderately priced part, and the rest of the washer, including the motor, drive and controls, is not affected by this failure. On a Bravos XL that otherwise runs well, replacing the valve is far cheaper than buying a new washer. If a washer also has other symptoms, such as leaking, loud spinning or repeated error codes, our technician will check those at the same visit and tell you honestly whether repair still makes sense.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Make sure both water faucets behind the washer are fully open.</li>\n<li>Check that the fill hoses are not kinked or pinched behind the machine.</li>\n<li>Turn off the faucets, remove the hoses and look at the small screens where they connect to the washer. Clogged screens can slow the fill.</li>\n<li>Check another faucet in the house to confirm you have normal water pressure.</li>\n</ol>\n<p>If the faucets are open and your washer still won't fill, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians serve Columbus and all of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "The washer would not take in any water, so no cycle could run. A failed water inlet valve was the cause.",
+ "published": "2026-12-07",
+ "seo_title": "Maytag Bravos XL Washer Not Filling With Water | Columbus, OH",
+ "card_title": "Maytag Bravos XL Washer Won't Fill",
+ "repair_date": "2026-12-03",
+ "product_name": "Maytag Bravos XL top-load washer"
+}

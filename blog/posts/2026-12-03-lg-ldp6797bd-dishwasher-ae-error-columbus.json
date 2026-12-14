@@ -1,0 +1,76 @@
+{
+ "ref": "e699049185ec1dc9aa99b933093f1cd3f8acce7851fde19fdd44a3b906620711",
+ "zip": "43205",
+ "city": "Columbus",
+ "desc": "A Columbus LG dishwasher (LDP6797BD) kept flashing the AE error code. Our technician found a faulty float switch and replaced it.",
+ "slug": "lg-ldp6797bd-dishwasher-ae-error-columbus",
+ "brand": "LG",
+ "model": "LDP6797BD",
+ "short": "LG dishwasher AE error",
+ "title": "LG Dishwasher Keeps Flashing the AE Error (LDP6797BD, Columbus, OH)",
+ "photos": [
+  {
+   "alt": "Black stainless LG built-in dishwasher under a white kitchen counter in Columbus, Ohio",
+   "blur": [
+    [
+     0.3,
+     0,
+     0.47,
+     0.15
+    ]
+   ],
+   "file": "lg-ldp6797bd-dishwasher-columbus.webp",
+   "cover": true,
+   "caption": "The customer's LG dishwasher, photographed by our technician on site.",
+   "card_alt": "LG dishwasher repaired in Columbus, OH",
+   "crm_attachment": "e37f0b20-e3bf-47e1-9538-e27171e34c4a"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Columbus called us because their LG dishwasher kept flashing the error code <strong>AE</strong>. While this code is showing, the dishwasher will not finish a normal cycle.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The dishwasher was an LG <strong>LDP6797BD</strong>, a built-in, top-control model in black stainless steel. The model number is printed on the rating label along the edge of the tub, visible when the door is open.</p>"
+  },
+  {
+   "h": "What the AE code means",
+   "html": "<p>On LG dishwashers, AE is the leak error. Under the tub there is a shallow base pan. If water collects there, it lifts a small plastic float, and the float presses a switch that tells the control board there is a leak. The board then stops the wash and usually runs the drain pump to protect your floor.</p><p>That means AE can have two kinds of causes: real water in the base pan, or a problem with the float and switch themselves. A float that sticks in the raised position, or a switch that has failed, can report a leak when there is none, and the code keeps coming back no matter how many times the dishwasher is reset.</p>"
+  },
+  {
+   "h": "Why a reset doesn't clear it for good",
+   "html": "<p>Many owners try turning the dishwasher off, unplugging it or flipping the breaker, and sometimes the code disappears for a while. That works only when a little water in the base pan dries out and lets the float drop. If the float or the switch itself is faulty, the signal comes back as soon as the board checks it again, often within minutes of starting a new cycle. Tilting or shaking the dishwasher to drain the pan is not a good idea either: it can damage the floor, the water line or the cabinet, and it does not fix a bad switch.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician checked the leak-detection system under the tub and found the <strong>float switch</strong> was at fault. Because the switch was sending the leak signal to the control board, the dishwasher kept stopping and flashing AE.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>We replaced the float switch. The job was completed in a single visit, and the customer signed off on the repair.</p>"
+  },
+  {
+   "h": "Signs of a float switch problem",
+   "html": "<ul class=\"list\">\n<li>The AE code appears again and again, even after the dishwasher is turned off and on</li>\n<li>The drain pump runs on its own while the dishwasher is idle</li>\n<li>A cycle stops partway through with the code flashing</li>\n<li>No visible water on the floor, yet the dishwasher keeps reporting a leak</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>Usually, yes. A float switch is a small, inexpensive part compared with a new dishwasher, and the rest of the machine, including the pumps, spray arms and control board, is not affected by this fault. If water really is reaching the base pan, the leak source should be found and fixed at the same time, otherwise the error will return.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Use only dishwasher detergent. Regular dish soap makes heavy suds that can spill into the base pan and trigger AE.</li>\n<li>Look on the floor in front of and under the door for water.</li>\n<li>Check that the door closes fully and nothing is blocking the door seal.</li>\n<li>Turn the power off at the breaker and leave it off for several hours so any small amount of water in the base pan can dry, then try one cycle.</li>\n</ol>\n<p>If the AE code keeps coming back, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians serve Columbus and all of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Dishwasher",
+ "card_text": "The dishwasher kept showing the AE error. A new float switch fixed it.",
+ "published": "2026-12-09",
+ "seo_title": "LG Dishwasher AE Error (LDP6797BD) | Columbus, OH",
+ "card_title": "LG Dishwasher Flashing AE",
+ "repair_date": "2026-12-03",
+ "product_name": "LG LDP6797BD built-in dishwasher"
+}
