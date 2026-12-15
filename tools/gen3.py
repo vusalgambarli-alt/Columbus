@@ -22,8 +22,14 @@ def _short_date(s):
 
 
 def _area_path(city):
-    p = f'/areas/{city.lower().replace(" ", "-")}-oh/'
-    return p if os.path.exists('.' + p + 'index.html') else None
+    if not city:
+        return None
+    key = city.strip().lower()
+    for c in CITIES:
+        if c['name'].lower() == key:
+            p = f'/areas/{c["slug"]}/'
+            return p if os.path.exists('.' + p + 'index.html') else None
+    return None
 
 
 def _brand_path(brand):
@@ -93,7 +99,7 @@ for P in POSTS:
         art["about"] = {"@type": "Product", "name": P['product_name']}
         if P.get('brand'):
             art["about"]["brand"] = {"@type": "Brand", "name": P['brand']}
-    paths.append(page(p, P['seo_title'], P['desc'], e(P['title']), f'A real repair from our technicians in {e(P["city"])}, Ohio.', body,
+    paths.append(page(p, P['seo_title'], P['desc'], e(P['title']), (f'A real repair from our technicians in {e(P["city"])}, Ohio.' if P.get('city') else 'A real repair from our technicians.'), body,
                       [H, ('Recent Repairs', '/blog/'), (P['short'], p)], [art], appliance=P['appliance'] if P['appliance'] in APP.values() else None))
 
 
