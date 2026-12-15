@@ -1,0 +1,96 @@
+{
+ "ref": "15a5c9456e161f3b3268ccf136bf13e7cac00563c99947dd8089962fa26834db",
+ "zip": "43221",
+ "city": "Columbus",
+ "desc": "An LG WT7300CW top-load washer in Columbus stopped draining and spinning. The fix was a new drain pump, not the filter under the pulsator.",
+ "slug": "lg-top-load-washer-wont-drain-or-spin-columbus",
+ "brand": "LG",
+ "model": "WT7300CW",
+ "short": "LG washer not draining",
+ "title": "LG Top-Load Washer Wouldn't Drain or Spin: New Drain Pump (WT7300CW, Columbus, OH)",
+ "photos": [
+  {
+   "alt": "White LG top-load washer with a drain pump in bubble wrap resting on the glass lid",
+   "blur": [
+    [
+     0.12,
+     0.59,
+     0.34,
+     0.68
+    ]
+   ],
+   "file": "lg-wt7300cw-washer-drain-pump.webp",
+   "cover": true,
+   "caption": "The LG washer during the visit, with a drain pump resting on the lid.",
+   "card_alt": "LG top-load washer and drain pump",
+   "crm_attachment": "b599f7d5-0d93-4861-821e-f9131ba9dcec",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "alt": "LG washer rating label showing model WT7300CW",
+   "blur": [
+    [
+     0.45,
+     0.12,
+     0.96,
+     0.31
+    ],
+    [
+     0.49,
+     0.57,
+     0.93,
+     0.71
+    ]
+   ],
+   "file": "lg-wt7300cw-rating-label.webp",
+   "caption": "Rating label with the model number. Serial number and barcodes blurred.",
+   "crm_attachment": "6d26c99c-9065-4a03-b5df-e531aa860678",
+   "width": 960,
+   "height": 720
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "Water that would not leave the tub",
+   "html": "<p>In one of our recent repairs, an LG top-load washer stopped draining, and because it could not empty, it would not spin either. The owner had a reasonable theory: a clogged filter. They tried to clean it themselves, but the filter they were hunting for seemed to sit under the pulsator, and the pulsator would not lift off.</p>{photo:0}"
+  },
+  {
+   "h": "The washer",
+   "html": "<p>The machine was an LG <strong>WT7300CW</strong>, a white top-load washer with a glass lid and LG's direct-drive motor.</p>{photo:1}"
+  },
+  {
+   "h": "Why the pulsator was the wrong door",
+   "html": "<p>It is a common and understandable mistake. Many front-load washers have a pump filter behind a small panel at the bottom, so people expect the same on a top-loader. On a lot of top-load models there is no filter meant for the owner to clean, and the pulsator is held on by a bolt under a cap. Forcing it can crack the cap or strip the bolt, and even with it off, the drain pump is not reached from inside the tub. The pump sits underneath the washer.</p>"
+  },
+  {
+   "h": "What our technician did",
+   "html": "<p>Our technician <strong>replaced the drain pump</strong>. With a working pump the washer can empty the tub again, which is what allows the spin to start, and the job was completed.</p>"
+  },
+  {
+   "h": "How a failing drain pump shows itself",
+   "html": "<ul><li>Water still in the tub at the end of a cycle, or clothes left soaking wet.</li><li>The washer stops at the drain or spin step, sometimes with a drain-related code on the display.</li><li>A humming sound with no water moving, which can mean the pump is trying but is jammed or worn out.</li><li>Draining that has been getting slower over several weeks before it stops completely.</li></ul>"
+  },
+  {
+   "h": "Is a new pump worth it?",
+   "html": "<p>For a washer that otherwise runs well, usually yes. A drain pump is a self-contained part that a technician can swap without taking the whole machine apart, and it does not involve the motor, the tub or the electronics. It is one of the more straightforward washer repairs, and it brings back both draining and spinning at once.</p>"
+  },
+  {
+   "h": "Before you book",
+   "html": "<p>Some checks are safe for anyone to do. Make sure the drain hose behind the washer is not kinked or pushed too far down into the standpipe. If the hose drains into a laundry sink, confirm the sink itself is draining. Look for anything that commonly slips past the tub, such as socks, hair ties and coins, and avoid overloading, which makes those small items easier to lose. If the tub still will not drain, stop running cycles; a pump that keeps straining on a blockage can burn out, and repeated attempts leave you with standing water.</p>"
+  },
+  {
+   "h": "Serving Greater Columbus",
+   "html": "<p>We repair washers and dryers in <a href=\"/areas/columbus-oh/\">Columbus</a>, <a href=\"/areas/upper-arlington-oh/\">Upper Arlington</a>, <a href=\"/areas/hilliard-oh/\">Hilliard</a>, <a href=\"/areas/grove-city-oh/\">Grove City</a>, <a href=\"/areas/dublin-oh/\">Dublin</a>, <a href=\"/areas/westerville-oh/\">Westerville</a>, <a href=\"/areas/gahanna-oh/\">Gahanna</a> and <a href=\"/areas/worthington-oh/\">Worthington</a>. If your washer is holding water, call <a href=\"tel:+13802208093\">(380) 220-8093</a>.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "The owner went looking for a filter under the pulsator. The washer needed a new drain pump.",
+ "published": "2026-12-09",
+ "seo_title": "LG Washer Not Draining or Spinning (WT7300CW) | Columbus, OH",
+ "card_title": "Water Stayed in the Tub",
+ "repair_date": "2026-11-28",
+ "product_name": "LG WT7300CW top-load washer"
+}

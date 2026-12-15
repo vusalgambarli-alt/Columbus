@@ -1,0 +1,101 @@
+{
+ "ref": "c0b483c69b55ea14f1d7840f78ac75d14dfaa57ab9519d2905fa3dcc4ddef988",
+ "zip": "43228",
+ "city": "Columbus",
+ "desc": "A Columbus LG DLEX4000W dryer kept showing D80 and D90 after the lint was cleaned. The real restriction was in the vent, which our technician replaced.",
+ "slug": "lg-dryer-d80-d90-codes-vent-columbus",
+ "brand": "LG",
+ "model": "DLEX4000W",
+ "short": "LG dryer D80 and D90 codes",
+ "title": "LG Dryer Kept Flashing D80 and D90 After the Lint Was Cleaned (DLEX4000W, Columbus, OH)",
+ "photos": [
+  {
+   "alt": "White LG ThinQ front-load electric dryer on a pedestal in a laundry closet",
+   "blur": [
+    [
+     0.42,
+     0,
+     0.74,
+     0.06
+    ]
+   ],
+   "file": "lg-dlex4000w-thinq-dryer.webp",
+   "cover": true,
+   "caption": "The LG dryer from this repair, photographed by our technician.",
+   "card_alt": "LG ThinQ electric dryer with a vent restriction code",
+   "crm_attachment": "bbe42afd-ef99-4368-b3ee-a75e6c5aa21c",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "alt": "LG dryer label inside the door opening showing model DLEX4000W",
+   "blur": [
+    [
+     0.56,
+     0.38,
+     0.82,
+     0.46
+    ],
+    [
+     0.6,
+     0.47,
+     0.74,
+     0.57
+    ]
+   ],
+   "file": "lg-dlex4000w-model-label.webp",
+   "caption": "Model label inside the door opening. Serial number and QR code blurred.",
+   "crm_attachment": "46ab7b1b-ce2d-4836-9caa-66d5fb5c67fb",
+   "width": 960,
+   "height": 1280
+  }
+ ],
+ "own_cta": true,
+ "related": [
+  [
+   "LG dryer D80 / D90 / D95 codes",
+   "/guides/lg-dryer-d80-error/"
+  ],
+  [
+   "Dryer not heating",
+   "/guides/dryer-not-heating/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "One of our recent repairs: the code that wouldn't go away",
+   "html": "<p>The owner of this LG electric dryer had already done the sensible first step. The display was showing <strong>D90</strong> and <strong>D80</strong>, so they cleaned out as much lint as they could reach. The dryer ran one load normally, then the same codes came back.</p><p>That pattern is worth knowing about: when cleaning the lint screen helps only once, the restriction usually is not in the screen at all.</p>{photo:0}"
+  },
+  {
+   "h": "The dryer",
+   "html": "<p>This was an LG <strong>DLEX4000W</strong>, a white front-load electric dryer from LG's ThinQ line, installed on a pedestal next to the matching washer.</p>{photo:1}"
+  },
+  {
+   "h": "What D80 and D90 actually measure",
+   "html": "<p>On many LG dryers the control watches how freely air leaves the machine. A code that starts with <strong>D</strong> followed by a number is an estimate of how restricted the exhaust path is: D80 means roughly 80 percent restricted, D90 roughly 90 percent. The dryer still runs, but it is warning you that hot, moist air is not getting out the way it should.</p><p>The exhaust path is longer than most people picture. It runs from the lint screen housing, through the back of the dryer, into the transition duct behind the machine and out through the wall or roof. A crushed section or a duct packed with lint anywhere along that run triggers the same warning.</p>"
+  },
+  {
+   "h": "What our technician did",
+   "html": "<p>Our technician traced the problem to the venting and <strong>replaced the dryer vent</strong>, then serviced the dryer as part of the visit. With a clear exhaust path the job was completed. For our full write-up on these codes, see <a href=\"/guides/lg-dryer-d80-error/\">LG dryer D80, D90 and D95 codes</a>.</p>"
+  },
+  {
+   "h": "Why it is worth fixing quickly",
+   "html": "<p>A restricted vent makes every load take longer and run hotter. Over time that heat works against thermal fuses, thermostats and the heating element, and it is a known fire risk when lint builds up near hot parts. Replacing a damaged section of vent is usually a small job compared with the parts a hot-running dryer eventually wears out, so on a dryer of this age the repair made clear sense.</p>"
+  },
+  {
+   "h": "What you can check before calling",
+   "html": "<ul><li>Pull the dryer forward and look at the duct behind it. If it is flattened against the wall or kinked, that alone can set off the code.</li><li>Go outside while the dryer runs and feel the exhaust hood. You should feel steady, warm airflow. Weak or no airflow points to a blockage in the run.</li><li>Check that the outdoor flap opens freely and is not blocked by lint, a nest or, in winter, ice and snow.</li><li>Foil or vinyl accordion duct crushes easily and traps lint in its ridges. Semi-rigid or rigid metal duct holds up better.</li></ul><p>If the code returns after those checks, the restriction is probably inside the wall run or the duct itself needs replacing. Our <a href=\"/guides/dryer-not-heating/\">dryer not heating guide</a> covers the related symptoms of long dry times and low heat.</p>"
+  },
+  {
+   "h": "Serving Greater Columbus",
+   "html": "<p>We repair dryers and dryer vents in <a href=\"/areas/columbus-oh/\">Columbus</a>, <a href=\"/areas/upper-arlington-oh/\">Upper Arlington</a>, <a href=\"/areas/hilliard-oh/\">Hilliard</a>, <a href=\"/areas/grove-city-oh/\">Grove City</a>, <a href=\"/areas/dublin-oh/\">Dublin</a>, <a href=\"/areas/westerville-oh/\">Westerville</a>, <a href=\"/areas/gahanna-oh/\">Gahanna</a> and <a href=\"/areas/worthington-oh/\">Worthington</a>. If your dryer keeps showing a vent code, call <a href=\"tel:+13802208093\">(380) 220-8093</a>.</p>"
+  }
+ ],
+ "appliance": "Dryer",
+ "card_text": "Cleaning the lint helped for one load. The lasting fix for this LG dryer was a new vent.",
+ "published": "2026-12-09",
+ "seo_title": "LG Dryer D80 / D90 Code Keeps Coming Back | Columbus, OH",
+ "card_title": "D80 and D90 Came Back After Lint Cleaning",
+ "repair_date": "2026-11-28",
+ "product_name": "LG DLEX4000W electric dryer"
+}

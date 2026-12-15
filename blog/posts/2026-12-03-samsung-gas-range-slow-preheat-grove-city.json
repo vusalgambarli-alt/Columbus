@@ -1,0 +1,96 @@
+{
+ "ref": "c3106b8686a36beca9f03be3593af2d564e9ea24ffa37d39f6a9a97d0234df09",
+ "zip": "43123",
+ "city": "Grove City",
+ "desc": "A Samsung NX58H5600SS gas range in Grove City preheated slowly, never reached temperature and its door would not seat. Igniters, door and controls were fixed.",
+ "slug": "samsung-gas-range-slow-preheat-grove-city",
+ "brand": "Samsung",
+ "model": "NX58H5600SS",
+ "short": "Samsung oven slow to preheat",
+ "title": "Samsung Gas Range Preheating Slowly and Door Not Seating Right (NX58H5600SS, Grove City, OH)",
+ "photos": [
+  {
+   "alt": "Stainless Samsung freestanding gas range with five control knobs and a large black oven window",
+   "blur": [
+    [
+     0.16,
+     0.91,
+     0.33,
+     1
+    ],
+    [
+     0.13,
+     0.5,
+     0.36,
+     0.74
+    ]
+   ],
+   "file": "samsung-nx58h5600ss-gas-range.webp",
+   "cover": true,
+   "caption": "The Samsung range from this repair.",
+   "card_alt": "Samsung stainless gas range",
+   "crm_attachment": "ef2af8bc-36df-4c8b-8a22-5e4d5470326a",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "alt": "Samsung gas range data label showing model NX58H5600SS and a May 2018 manufacture date",
+   "blur": [
+    [
+     0.57,
+     0.54,
+     0.68,
+     0.87
+    ]
+   ],
+   "file": "samsung-nx58h5600ss-data-label.webp",
+   "caption": "Data label with model and manufacture date. Serial number blurred.",
+   "crm_attachment": "2b13080c-ca97-4b33-afc7-54ffbe62a1ec",
+   "width": 960,
+   "height": 1280
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "An oven that never quite got there",
+   "html": "<p>The owner of this Samsung gas range described two problems. The oven preheated slowly and did not reach the set temperature, and the oven door would not go back on properly. There was some history too: an igniter had been replaced a few months earlier, the oven worked for a while, and then the slow heating returned.</p>{photo:0}"
+  },
+  {
+   "h": "The range",
+   "html": "<p>It was a Samsung <strong>NX58H5600SS</strong>, a stainless freestanding gas range with five burners and a convection oven. The label shows it was manufactured in May 2018.</p>{photo:1}"
+  },
+  {
+   "h": "Why slow heating often points to ignition",
+   "html": "<p>In a gas oven the igniter does more than light the flame once. Each time the oven cycles to hold temperature, the igniter has to heat up and pass enough current to open the gas valve again. A weak igniter can still light the burner eventually, so the oven does heat, just slowly, and it may give up before reaching the set point. Because the slow preheat came back months after an earlier igniter replacement, the ignition system was the first place to look again.</p><p>The door matters for a different reason. If an oven door does not sit square against its gasket, heat escapes around the edges, and the oven has to run longer to hold temperature.</p>"
+  },
+  {
+   "h": "What our technician did",
+   "html": "<p>Our technician <strong>replaced the igniters</strong>, <strong>fixed the oven door</strong> so it sat correctly, and <strong>restarted the control board</strong>. The job was completed and reported.</p>"
+  },
+  {
+   "h": "Signs to watch for",
+   "html": "<ul><li>Preheat takes noticeably longer than it did when the range was new.</li><li>Food on the recipe's time comes out underdone.</li><li>An oven thermometer reads well below the set temperature.</li><li>The door does not close flush, or you can feel heat along one edge while baking.</li></ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>On a range that is still in good shape, yes. Igniters and door hinges are replaceable parts, and none of this work touched the cooktop, the burners or the cabinet. Getting heat and the door seal right also means the oven stops wasting gas trying to keep up.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<p>Put an inexpensive oven thermometer on the middle rack and compare its reading with the display after preheat. Close the door gently and look along all four sides; any visible gap is worth mentioning when you book. Do not try to force a door back onto its hinges. Oven door hinges are spring-loaded and can snap closed on fingers. If the oven is slow and you smell gas while it is trying to light, turn it off and air out the kitchen before anything else.</p>"
+  },
+  {
+   "h": "Serving Greater Columbus",
+   "html": "<p>We repair gas and electric ranges in <a href=\"/areas/columbus-oh/\">Columbus</a>, <a href=\"/areas/upper-arlington-oh/\">Upper Arlington</a>, <a href=\"/areas/hilliard-oh/\">Hilliard</a>, <a href=\"/areas/grove-city-oh/\">Grove City</a>, <a href=\"/areas/dublin-oh/\">Dublin</a>, <a href=\"/areas/westerville-oh/\">Westerville</a>, <a href=\"/areas/gahanna-oh/\">Gahanna</a> and <a href=\"/areas/worthington-oh/\">Worthington</a>. If your oven is slow to preheat, call <a href=\"tel:+13802208093\">(380) 220-8093</a>.</p>"
+  }
+ ],
+ "appliance": "Oven / Range",
+ "card_text": "An igniter replaced months earlier had stopped working. New igniters, a door fix and a control restart.",
+ "published": "2026-12-11",
+ "seo_title": "Samsung Gas Oven Slow Preheat (NX58H5600SS) | Grove City, OH",
+ "card_title": "Slow Preheat, Second Time Around",
+ "repair_date": "2026-12-03",
+ "product_name": "Samsung NX58H5600SS gas range"
+}
