@@ -52,3 +52,10 @@ The problem → The model (if known) → What our technician found → The fix (
 Signs of this problem → Is it worth repairing? → What you can check first. 500–900 words.
 Existing guides (link when relevant): see `/guides/` (Samsung 4C/5C, LG OE/IE/dE, Whirlpool F9 E1, Bosch E24/E25/E15,
 refrigerator not cooling, dryer not heating, washer not draining, dishwasher not draining).
+
+## Location rules (checked by gen3.py)
+- `city` must be written exactly like a `name` in CITIES in tools/gen.py (e.g. "Grove City"); every post then links
+  to that city page and to the appliance page under "Related guides" (also when the post has its own call-to-action).
+- Place names: "<City>, OH" in titles, "<City>, Ohio" in sentences. A post that names another state or another site's
+  city (WRONG_PLACES in gen3.py) is skipped by the build ("skip (wrong place name ...)") — fix the JSON and push again.
+- City unknown: leave `city` and `zip` empty (the page says "Greater Columbus"). Never invent a city.

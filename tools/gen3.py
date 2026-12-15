@@ -32,6 +32,15 @@ def _area_path(city):
     return None
 
 
+# Location check: a post must not name another state or another site's city.
+WRONG_PLACES = [r'\bPennsylvania\b', r', PA\b', r'\bPittsburgh\b', r'\bCleveland\b', r'\bCincinnati\b']
+
+
+def _wrong_place(P):
+    txt = json.dumps({k: P.get(k) for k in ('title', 'seo_title', 'desc', 'card_title', 'card_text', 'sections', 'photos')}, ensure_ascii=False)
+    return [w for w in WRONG_PLACES if re.search(w, txt)]
+
+
 def _brand_path(brand):
     if not brand:
         return None
@@ -42,6 +51,10 @@ def _brand_path(brand):
 POSTS = []
 for f in sorted(glob.glob('blog/posts/*.json')):
     P = json.load(open(f, encoding='utf8'))
+    _bad = _wrong_place(P)
+    if _bad:
+        print('skip (wrong place name ' + ', '.join(_bad) + '):', f)
+        continue
     P['photos'] = [x for x in P.get('photos', []) if os.path.exists('blog/img/' + x['file'])]
     if not P['photos']:
         print('skip (no photo yet):', f)
@@ -88,7 +101,7 @@ for P in POSTS:
             f'<p style="color:var(--gray-700);font-size:14px">Repair date: {_nice(P["repair_date"])} · {e(P["city"])}, OH ({e(P["zip"])}) · {e(P["appliance"])} repair</p>\n'
             f'{out}</div></section>\n'
             f'<section class="alt"><div class="container">\n'
-            + links_block("Related guides", [tuple(x) for x in P.get('related', [])] + [("More recent repairs", "/blog/")]) +
+            + links_block("Related guides", [tuple(x) for x in P.get('related', [])] + ([(f"Appliance repair in {P['city']}", area)] if area else [("Areas we serve", "/areas/")]) + ([(P["appliance"] + " repair", svc)] if svc else []) + [("More recent repairs", "/blog/")]) +
             '\n</div></section>')
     art = {"@context": "https://schema.org", "@type": "Article", "headline": P['title'], "description": P['desc'],
            "image": [SITE + '/blog/img/' + x['file'] for x in P['photos']],
