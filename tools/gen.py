@@ -248,7 +248,23 @@ def nav_links():
     s = ''.join(f'<a href="/{x["slug"]}/">{e(x["name"])}</a>' for x in SERVICES)
     return s
 
+def _fit_title(t):
+    # Google cuts titles after ~65 chars: drop the generic suffix when the title is too long
+    for suf in (' | Cincinnati Appliance Repair', ' | Columbus Appliance Repair', ' | Same-Day Service'):
+        if len(t) > 65 and t.endswith(suf):
+            t = t[:-len(suf)]
+    return t
+
+
+def _fit_desc(d):
+    # keep meta descriptions under ~160 chars by dropping whole trailing sentences
+    while len(d) > 165 and '. ' in d:
+        d = d[:d.rstrip('.').rfind('. ') + 1]
+    return d
+
+
 def page(path, title, desc, h1, lead, body, crumbs, extra_ld=(), appliance=None):
+    title, desc = _fit_title(title), _fit_desc(desc)
     url = SITE + path
     crumb_html = ' › '.join(f'<a href="{u}">{e(n)}</a>' for n,u in crumbs[:-1]) + ' › ' + e(crumbs[-1][0])
     lds = [crumbs_ld(crumbs)] + list(extra_ld)
@@ -407,7 +423,7 @@ for c in CITIES:
 </div></section>'''
     p = f'/areas/{c["slug"]}/'
     svc_ld = {"@context":"https://schema.org","@type":"Service","serviceType":"Appliance Repair","name":f'Appliance Repair in {c["name"]}, OH',"provider":{"@id":BUSINESS_ID},"areaServed":{"@type":"Place","name":f'{c["name"]}, OH'},"url":SITE+p}
-    paths.append(page(p, (f'Appliance Repair {c["name"]}, Columbus OH' if c['slug'].endswith('-columbus') else f'Appliance Repair {c["name"]}, OH')+' | Same-Day Service', f'Appliance repair in {c["name"]}, OH{(' ('+c["zips"]+')') if c['zips'] and len(c['zips'])<30 else ''}. Refrigerator, washer, dryer, dishwasher and oven repair. $99 diagnostic waived with repair. Call {PHONE}.',
+    paths.append(page(p, ('Columbus Appliance Repair Service Area & Suburbs' if c['slug']=='columbus-oh' else (f'Appliance Repair {c["name"]}, Columbus OH' if c['slug'].endswith('-columbus') else f'Appliance Repair {c["name"]}, OH')+' | Same-Day Service'), f'Appliance repair in {c["name"]}, OH{(' ('+c["zips"]+')') if c['zips'] and len(c['zips'])<30 else ''}. Refrigerator, washer, dryer, dishwasher and oven repair. $99 diagnostic waived with repair. Call {PHONE}.',
         f'Appliance Repair in <span class="accent">{e(c["name"])}, OH</span>', f'Same-day refrigerator, washer, dryer, dishwasher and oven repair in {c["name"]} and nearby.', body, [H,('Service Areas','/areas/'),(c['name'],p)], [svc_ld]))
 
 # hub pages
