@@ -1,0 +1,72 @@
+{
+ "ref": "713ae3e546640a7bd4278c18072f98d5848b017bc91bab76814ef8934a3d8140",
+ "zip": "43110",
+ "city": "Canal Winchester",
+ "desc": "A Canal Winchester Maytag front-load dryer (MED5630HC0) made a loud noise every time it started. We replaced the idler pulley and drum rollers.",
+ "slug": "maytag-med5630hc0-dryer-loud-noise-canal-winchester",
+ "brand": "Maytag",
+ "model": "MED5630HC0",
+ "short": "Maytag dryer loud noise",
+ "title": "Maytag Dryer Makes a Loud Noise When It Starts (MED5630HC0, Canal Winchester, OH)",
+ "photos": [
+  {
+   "alt": "Gray Maytag front-load electric dryer with the door open in a Canal Winchester, Ohio laundry room",
+   "blur": [
+    [
+     0.32,
+     0.33,
+     0.61,
+     0.4
+    ]
+   ],
+   "file": "maytag-med5630hc0-dryer-canal-winchester.webp",
+   "cover": true,
+   "caption": "The customer's Maytag dryer, photographed by our technician on site.",
+   "card_alt": "Maytag dryer repaired in Canal Winchester, OH",
+   "crm_attachment": "57839e5d-a447-4179-b6c3-f08914170b73"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Canal Winchester called us because their Maytag front-load dryer made a loud noise every time it started. A noise like this tends to get worse over time, so it is worth having checked before something wears through.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The dryer was a Maytag <strong>MED5630HC0</strong>, an electric front-load dryer in a metallic gray finish with the Extra Power cycle knob. The model number comes from the rating label inside the door opening.</p>"
+  },
+  {
+   "h": "What spins inside a dryer",
+   "html": "<p>A dryer drum is heavy, and it turns on a few simple parts. A motor at the bottom turns a long belt that wraps around the outside of the drum. An <strong>idler pulley</strong> presses on that belt to keep it tight. At the back of the drum, small wheels called <strong>drum rollers</strong> carry the weight of the drum and the wet clothes while it turns.</p><p>Each of these parts has a bearing or bushing that wears with use. When one wears out, it stops rolling smoothly and starts to squeal, thump, grind or rumble. The noise is often loudest when the dryer first starts, because the motor is pulling the full load from a standstill.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the noise to worn rotating parts in the drum drive: the <strong>idler pulley</strong> and the <strong>drum rollers</strong>. With these parts no longer turning smoothly, the dryer was loudest at startup, exactly as the customer described.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>We replaced the idler pulley and the drum rollers, and performed maintenance on the dryer while it was open. The job was completed in a single visit, and the customer signed off on the repair.</p>"
+  },
+  {
+   "h": "Signs of worn pulleys and rollers",
+   "html": "<ul class=\"list\">\n<li>A loud squeal or screech when the dryer starts, which may fade as it warms up</li>\n<li>A rhythmic thumping or rumbling while the drum turns</li>\n<li>Grinding or scraping from the bottom or back of the dryer</li>\n<li>The noise gets louder with heavier loads such as towels and bedding</li>\n<li>The drum turns roughly or the dryer shakes more than it used to</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>Yes, in most cases. Idler pulleys and drum rollers are wear parts, and they are inexpensive compared with a new dryer. Replacing them while the dryer is open also gives the technician a chance to clean out lint and look over the belt and the rest of the drive. Waiting too long is the bigger risk: a seized pulley can shred the belt, and a worn roller can damage its shaft or let the drum drag, which turns a simple repair into a larger one.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Empty the drum and check for coins, buttons, zippers or hair pins. Loose metal objects can sound like a mechanical problem.</li>\n<li>Run the dryer empty for a minute. If the noise is still there with no clothes, the cause is inside the dryer.</li>\n<li>Make sure the dryer sits level and all four feet touch the floor.</li>\n<li>Stop using the dryer if you hear grinding or smell burning, and unplug it until it is checked.</li>\n</ol>\n<p>If your dryer is noisy, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians serve Canal Winchester and all of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Dryer",
+ "card_text": "The dryer made a loud noise every time it started. Worn idler pulley and drum rollers were replaced.",
+ "published": "2026-12-16",
+ "seo_title": "Maytag Dryer Loud Noise at Startup | Canal Winchester, OH",
+ "card_title": "Maytag Dryer Loud at Startup",
+ "repair_date": "2026-12-03",
+ "product_name": "Maytag MED5630HC0 electric front-load dryer"
+}
