@@ -23,7 +23,9 @@
    "cover": true,
    "caption": "The customer's GE side-by-side refrigerator, photographed by our technician on site.",
    "card_alt": "GE side-by-side refrigerator repaired in Columbus, OH",
-   "crm_attachment": "56c7b5d6-4bcf-4ce9-b54f-5870bc84fdeb"
+   "crm_attachment": "56c7b5d6-4bcf-4ce9-b54f-5870bc84fdeb",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": true,
