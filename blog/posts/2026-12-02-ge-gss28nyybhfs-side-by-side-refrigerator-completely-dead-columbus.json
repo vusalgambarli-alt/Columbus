@@ -1,0 +1,72 @@
+{
+ "ref": "45e0ef7e5d40ba82a7fed309a95cc866795bf33403e0988147d25a96f6596163",
+ "zip": "43235",
+ "city": "Columbus",
+ "desc": "A GE side-by-side refrigerator (GSS28NYYBHFS) in Columbus lost all power even though the outlet and breaker were fine. We replaced the main control board.",
+ "slug": "ge-gss28nyybhfs-side-by-side-refrigerator-completely-dead-columbus",
+ "brand": "GE",
+ "model": "GSS28NYYBHFS",
+ "short": "GE refrigerator completely dead",
+ "title": "GE Side-by-Side Refrigerator Went Completely Dead (GSS28NYYBHFS, Columbus, OH)",
+ "photos": [
+  {
+   "alt": "GE stainless steel side-by-side refrigerator with a door dispenser in a Columbus, Ohio kitchen",
+   "blur": [
+    [
+     0.34,
+     0.12,
+     0.45,
+     0.19
+    ]
+   ],
+   "file": "ge-gss28nyybhfs-side-by-side-columbus.webp",
+   "cover": true,
+   "caption": "The customer's GE side-by-side refrigerator, photographed by our technician on site.",
+   "card_alt": "GE side-by-side refrigerator repaired in Columbus, OH",
+   "crm_attachment": "56c7b5d6-4bcf-4ce9-b54f-5870bc84fdeb"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "What the homeowner noticed",
+   "html": "<p>A homeowner in Columbus called us because their GE side-by-side refrigerator was completely dead. The inside lights went out first, and then everything else stopped. They had already plugged it into another outlet and checked the breakers, and both were fine.</p>\n{photo:0}"
+  },
+  {
+   "h": "The refrigerator",
+   "html": "<p>The refrigerator was a GE side-by-side with an ice and water dispenser in the door, model <strong>GSS28NYYBHFS</strong>, according to the rating label inside the cabinet.</p>"
+  },
+  {
+   "h": "Why the order of events matters",
+   "html": "<p>The details the customer gave us were useful. A refrigerator that slowly warms up while the lights stay on usually has a cooling problem: a fan, a frosted coil or the compressor. A refrigerator where the lights die first and then nothing runs at all points to the electrical side. And when another outlet and the breakers have already been ruled out, the problem is almost certainly inside the refrigerator itself.</p><p>On this GE, the main control board sits at the center of that electrical side. Power from the cord goes to the board, and the board feeds the lights, the fans, the dispenser and the compressor. If the board loses its own power supply, every one of those goes quiet at once.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician confirmed that the fault was in the <strong>main control board</strong>. The board was no longer passing power on to the rest of the refrigerator.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>A replacement board was ordered. On the return visit our technician installed the new main control board, reconnected the wiring harnesses, secured the board in place and restored power to the refrigerator. The job was completed.</p>"
+  },
+  {
+   "h": "Clues that point to the control board",
+   "html": "<ul class=\"list\">\n<li>Interior lights, display and dispenser all go dark together</li>\n<li>The outlet works with another appliance and the breaker is not tripped</li>\n<li>No fan noise and no compressor hum at all</li>\n<li>A burnt smell or a faint click from the back before the refrigerator died</li>\n<li>The refrigerator comes back briefly after being unplugged, then shuts off again</li>\n</ul>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>When a whole refrigerator goes dark, many people assume it is finished. In many cases it is not. A control board is a single part, and swapping it does not involve the sealed refrigerant system. If the compressor and the cabinet are in good shape, a new board can put the refrigerator back to work for far less than a new side-by-side, which also has to be delivered, leveled and hooked up to the water line.</p>"
+  },
+  {
+   "h": "Before you call",
+   "html": "<ol class=\"list\">\n<li>Plug something small, like a phone charger, into the refrigerator's outlet to confirm it has power.</li>\n<li>Check the breaker and any GFCI outlet on the same circuit.</li>\n<li>Look for a control lock, Sabbath mode or showroom mode that may have been switched on.</li>\n<li>Move perishable food to a cooler with ice right away. Keep the doors closed as much as possible.</li>\n</ol>\n<p>If your refrigerator has lost power and the outlet is fine, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians serve Columbus and all of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "The lights went out, then everything stopped. A new main control board brought the power back.",
+ "published": "2026-12-18",
+ "seo_title": "GE Refrigerator Completely Dead, No Power | Columbus, OH",
+ "card_title": "GE Fridge With No Power at All",
+ "repair_date": "2026-12-02",
+ "product_name": "GE GSS28NYYBHFS side-by-side refrigerator"
+}
