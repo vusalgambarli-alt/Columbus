@@ -1,0 +1,78 @@
+{
+ "ref": "d6f4ae8a35a54012f3a3d36999ac7f08ce5a080848966f48d64788ce9894c806",
+ "zip": "43203",
+ "city": "Columbus",
+ "desc": "A Columbus customer had a motor ready for their Electrolux ELTE7300AW laundry tower dryer. Our technician found the motor working and replaced the dryer belt instead.",
+ "slug": "electrolux-laundry-tower-dryer-belt-not-motor-columbus",
+ "brand": "Electrolux",
+ "model": "ELTE7300AW0",
+ "short": "Electrolux dryer belt replaced",
+ "title": "Electrolux Laundry Tower Dryer: Ready for a New Motor, Needed a Belt (Columbus, OH)",
+ "photos": [
+  {
+   "alt": "White Electrolux stacked laundry tower with the dryer on top and the front-load washer below, in a Columbus laundry nook",
+   "file": "electrolux-laundry-tower-dryer-columbus.webp",
+   "cover": true,
+   "caption": "The Electrolux laundry tower after the visit, dryer on top.",
+   "card_alt": "Electrolux laundry tower dryer repaired in Columbus, OH",
+   "crm_attachment": "5181694a-5ba1-4cc7-abcd-7eb78c2ce46f"
+  },
+  {
+   "alt": "Electrolux Home Products label showing model ELTE7300AW0, washer-dryer",
+   "blur": [
+    [
+     0.49,
+     0.45,
+     0.74,
+     0.62
+    ]
+   ],
+   "file": "electrolux-elte7300aw0-model-label.webp",
+   "caption": "Model label at the door opening. Serial number and barcodes blurred.",
+   "crm_attachment": "f9f29ce5-af01-4469-a7de-b0f0d3030ee9"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "A motor waiting to be installed",
+   "html": "<p>This call in Columbus started differently from most. The customer had already been told by a previous technician that the motor in their Electrolux dryer was faulty, and they had bought a replacement motor. They booked us to install it.</p><p>A motor is one of the bigger parts in a dryer, and swapping it means taking much of the machine apart. Before doing that, our technician wanted to confirm the diagnosis.</p>{photo:0}"
+  },
+  {
+   "h": "The machine",
+   "html": "<p>It was an Electrolux <strong>ELTE7300AW0</strong>, a single-unit laundry tower with a front-load washer at the bottom and an electric dryer on top. The label dates it to April 2024, so it was a fairly new machine.</p>{photo:1}"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>When he checked the dryer, the <strong>motor was operating normally</strong>, and he found no issue with it at the time of the visit. The part that needed replacing was the <strong>dryer belt</strong>, the long rubber belt that wraps around the drum and connects it to the motor pulley.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>Our technician replaced the dryer belt and performed maintenance on the dryer. The motor the customer had bought was not installed, since the original one was working. The job was completed the same day.</p>"
+  },
+  {
+   "h": "Why a belt can be mistaken for a motor",
+   "html": "<p>From the outside, a broken belt and a failed motor can look alike: you press Start, and the drum doesn't turn. But there are differences a technician checks for:</p><ul class=\"list\"><li>With a broken belt, the motor usually still runs. You may hear it hum or spin freely, and the drum turns easily by hand with no resistance.</li><li>A failed motor often makes no sound at all, or hums without turning, and may trip a thermal protector.</li><li>With the belt off, the motor can be run and tested on its own, which settles the question.</li></ul><p>That test takes minutes and can save the cost of a part that wasn't needed.</p>"
+  },
+  {
+   "h": "Signs your dryer belt is going",
+   "html": "<ul class=\"list\"><li>A thumping or slapping sound as the drum turns.</li><li>A squeal at start-up.</li><li>The drum spins slowly or stops while the dryer keeps running.</li><li>Clothes come out unevenly dried because they weren't tumbled.</li><li>A burning-rubber smell.</li></ul>"
+  },
+  {
+   "h": "A note on second opinions",
+   "html": "<p>If you've been told an appliance needs a major part, it's reasonable to ask how that was confirmed. A good diagnosis explains the test that pointed to the part, not just the part. On a two-year-old laundry tower like this one, the difference between a belt and a motor is a big one, both in cost and in time without a dryer.</p>"
+  },
+  {
+   "h": "Before you book",
+   "html": "<ol class=\"list\"><li>Make sure the dryer door closes fully; a faulty door switch also stops the drum.</li><li>Clean the lint screen and check the vent for blockage.</li><li>With the power off, try turning the drum by hand. If it spins with no resistance at all, the belt may be broken.</li><li>Write down what you hear when you press Start; it helps the diagnosis.</li></ol><p>If your dryer drum won't turn, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians cover Columbus and the rest of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Dryer",
+ "card_text": "The customer had been told the dryer motor was bad. Our technician tested it, found it running normally and replaced the belt.",
+ "published": "2027-01-04",
+ "seo_title": "Electrolux ELTE7300AW Dryer Belt, Not Motor | Columbus, OH",
+ "card_title": "The Motor Wasn't the Problem",
+ "repair_date": "2026-12-08",
+ "product_name": "Electrolux ELTE7300AW0 laundry tower (washer-dryer)"
+}
