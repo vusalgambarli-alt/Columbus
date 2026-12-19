@@ -15,7 +15,9 @@
    "cover": true,
    "caption": "The Maytag Neptune dryer, photographed by our technician at the first visit.",
    "card_alt": "Maytag Neptune dryer repaired in Grove City, OH",
-   "crm_attachment": "23c4f20f-ccd2-44c0-89fc-13d7b6cd3fc1"
+   "crm_attachment": "23c4f20f-ccd2-44c0-89fc-13d7b6cd3fc1",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Maytag clothes dryer label showing model number MDE5500AYW",
@@ -29,7 +31,9 @@
    ],
    "file": "maytag-mde5500ayw-model-label.webp",
    "caption": "Model label at the lint screen opening. Serial number blurred.",
-   "crm_attachment": "05fbe410-a689-4f6e-94da-ffb4d65e05b0"
+   "crm_attachment": "05fbe410-a689-4f6e-94da-ffb4d65e05b0",
+   "width": 960,
+   "height": 720
   }
  ],
  "own_cta": true,
