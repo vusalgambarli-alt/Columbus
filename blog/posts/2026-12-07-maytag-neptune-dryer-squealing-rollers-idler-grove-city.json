@@ -1,0 +1,78 @@
+{
+ "ref": "66d61456ef96b441ff65372993b4b13de5b69f4c38111b70b6da63f8a7579ce8",
+ "zip": "43123",
+ "city": "Grove City",
+ "desc": "A Maytag Neptune MDE5500AYW dryer in Grove City squealed whenever it ran. Our technician replaced the idler pulley assembly, the drum support rollers and the drive belt.",
+ "slug": "maytag-neptune-dryer-squealing-rollers-idler-grove-city",
+ "brand": "Maytag",
+ "model": "MDE5500AYW",
+ "short": "Maytag Neptune dryer squealing",
+ "title": "Squealing Maytag Neptune Dryer: Idler Pulley, Rollers and Belt (Grove City, OH)",
+ "photos": [
+  {
+   "alt": "White Maytag Neptune electric dryer with a cream control console and a foil vent duct behind it, in a Grove City laundry room",
+   "file": "maytag-neptune-dryer-grove-city.webp",
+   "cover": true,
+   "caption": "The Maytag Neptune dryer, photographed by our technician at the first visit.",
+   "card_alt": "Maytag Neptune dryer repaired in Grove City, OH",
+   "crm_attachment": "23c4f20f-ccd2-44c0-89fc-13d7b6cd3fc1"
+  },
+  {
+   "alt": "Maytag clothes dryer label showing model number MDE5500AYW",
+   "blur": [
+    [
+     0.55,
+     0.34,
+     0.97,
+     0.53
+    ]
+   ],
+   "file": "maytag-mde5500ayw-model-label.webp",
+   "caption": "Model label at the lint screen opening. Serial number blurred.",
+   "crm_attachment": "05fbe410-a689-4f6e-94da-ffb4d65e05b0"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "A squeal from the laundry room",
+   "html": "<p>A homeowner in Grove City called us about their Maytag dryer squealing whenever it ran. They had a guess already: the pulley. It's a good instinct, because a high-pitched squeal from a dryer almost always comes from something that spins along with the drum.</p>{photo:0}"
+  },
+  {
+   "h": "The dryer",
+   "html": "<p>It was a Maytag Neptune <strong>MDE5500AYW</strong>, an electric front-load dryer with the angled console and the door that drops down. Neptune dryers were built heavy, and many of them are still working in Ohio basements and laundry rooms.</p>{photo:1}"
+  },
+  {
+   "h": "What turns the drum",
+   "html": "<p>A dryer drum is a big, heavy cylinder that has to turn smoothly for an hour or more. Three kinds of parts make that happen:</p><ul class=\"list\"><li>The <strong>drive belt</strong> wraps around the whole drum and around a small pulley on the motor.</li><li>The <strong>idler pulley</strong> presses on the belt to keep it tight. It spins fast and works on every load.</li><li>The <strong>drum support rollers</strong> (support bearing wheels) carry the weight of the drum and the wet clothes as it turns.</li></ul><p>When the bearing in the idler pulley or in the rollers wears out, it starts to squeal or chirp. Worn rollers can also wobble or develop flat spots, which adds a thump, and a belt that has been running over worn parts often shows wear too.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>After inspecting the dryer, our technician found worn or damaged drum support and drive components. His recommendation was to replace the <strong>idler pulley assembly</strong>, the <strong>drum support bearing wheels (rollers)</strong> and the <strong>drive belt</strong> to restore proper drum rotation, then run a full operational test. The parts were ordered for this model.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>When the parts arrived, our technician returned and replaced the idler pulley assembly, the drum rollers and the drive belt together. The job was completed on that visit.</p>"
+  },
+  {
+   "h": "Why replace them as a set",
+   "html": "<p>These parts wear together. They share the same load, the same heat and the same number of hours. Replacing only the part that squeals loudest often means the next-worst part starts squealing a few months later, and the dryer has to be opened again. Doing the idler, rollers and belt at once costs less in labor over time and leaves the drum turning on fresh parts all around.</p>"
+  },
+  {
+   "h": "Sounds that mean it's time for a check",
+   "html": "<ul class=\"list\"><li>A steady squeal or chirp that starts with the drum.</li><li>Rhythmic thumping, once per drum turn.</li><li>Grinding or rumbling that gets louder with a heavy load.</li><li>A drum that hesitates or turns unevenly.</li></ul><p>Noise is the early warning. If a worn pulley seizes or a belt snaps, the dryer stops turning completely.</p>"
+  },
+  {
+   "h": "Before you call us",
+   "html": "<ol class=\"list\"><li>Empty the drum and run it for a minute. A noise that only appears with clothes may be a button or zipper hitting the drum.</li><li>Check pockets for coins and keys; they can lodge between the drum and the front seal.</li><li>Clean the lint screen and make sure the vent hose isn't crushed; poor airflow overheats parts.</li><li>If the noise keeps coming back, stop running long cycles until it's checked.</li></ol><p>For a dryer that squeals, thumps or grinds, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. We serve Grove City and the rest of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Dryer",
+ "card_text": "The owner suspected the pulley. It was the pulley, plus worn drum rollers and the belt that ties them together.",
+ "published": "2027-01-06",
+ "seo_title": "Maytag Neptune Dryer Squealing (MDE5500AYW) | Grove City, OH",
+ "card_title": "A Squeal Every Time It Ran",
+ "repair_date": "2026-12-07",
+ "product_name": "Maytag Neptune MDE5500AYW electric dryer"
+}
