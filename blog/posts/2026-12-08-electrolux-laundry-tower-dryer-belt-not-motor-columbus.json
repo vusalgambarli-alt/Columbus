@@ -15,7 +15,9 @@
    "cover": true,
    "caption": "The Electrolux laundry tower after the visit, dryer on top.",
    "card_alt": "Electrolux laundry tower dryer repaired in Columbus, OH",
-   "crm_attachment": "5181694a-5ba1-4cc7-abcd-7eb78c2ce46f"
+   "crm_attachment": "5181694a-5ba1-4cc7-abcd-7eb78c2ce46f",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Electrolux Home Products label showing model ELTE7300AW0, washer-dryer",
@@ -29,7 +31,9 @@
    ],
    "file": "electrolux-elte7300aw0-model-label.webp",
    "caption": "Model label at the door opening. Serial number and barcodes blurred.",
-   "crm_attachment": "f9f29ce5-af01-4469-a7de-b0f0d3030ee9"
+   "crm_attachment": "f9f29ce5-af01-4469-a7de-b0f0d3030ee9",
+   "width": 960,
+   "height": 720
   }
  ],
  "own_cta": true,
