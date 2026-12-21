@@ -1,0 +1,64 @@
+{
+ "ref": "b6a4c9056951869a54b2816c22e8caf8ee7812c0c460dd28f604ec134d957cd3",
+ "zip": "43017",
+ "city": "Dublin",
+ "desc": "A Dublin Whirlpool top-load washer (WTW4816FW2) took in only part of its water and then stopped filling. Our technician replaced the control board.",
+ "slug": "whirlpool-wtw4816fw2-washer-fills-partway-stops-dublin",
+ "brand": "Whirlpool",
+ "model": "WTW4816FW2",
+ "short": "Whirlpool washer partially fills",
+ "title": "Whirlpool Washer Fills Partway, Then Stops Adding Water (WTW4816FW2, Dublin, OH)",
+ "photos": [
+  {
+   "alt": "White Whirlpool top-load washer with the lid open in a Dublin, Ohio laundry room",
+   "file": "whirlpool-wtw4816fw2-washer-dublin.webp",
+   "cover": true,
+   "caption": "The customer's Whirlpool top-load washer, photographed by our technician on site.",
+   "card_alt": "Whirlpool top-load washer repaired in Dublin, OH",
+   "crm_attachment": "df32f5ba-74f6-470e-9a29-f25fd0ffb15e"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "A fill that quits early",
+   "html": "<p>A homeowner in Dublin called us about their Whirlpool top-load washer. It would start filling, take in part of the water it needed, and then stop. With too little water in the tub, loads could not wash or rinse properly.</p>\n{photo:0}"
+  },
+  {
+   "h": "About this washer",
+   "html": "<p>The machine was a white Whirlpool <strong>WTW4816FW2</strong>, a top-loader with a lid-mounted cycle chart and a center-post wash plate. The model number is printed on the label under the lid.</p>"
+  },
+  {
+   "h": "Who decides how much water goes in",
+   "html": "<p>On this type of Whirlpool, the washer does not simply fill to a fixed float level. The control board opens the inlet valve, watches the water level through a pressure sensor, and decides when the tub has enough for the load and the water level setting. That means a fill that stops early can come from several places: low water pressure at the faucets, a clogged screen or weak inlet valve, a problem with the pressure sensing, or the board itself ending the fill too soon.</p><p>Telling these apart is the main part of the job. A valve that cannot pass water usually gives a slow trickle from the start. A fill that runs normally and then cuts off points more toward the controls.</p>"
+  },
+  {
+   "h": "Diagnosis",
+   "html": "<p>Our technician checked the fill system and traced the problem to the <strong>control board</strong>. It was ending the fill before the tub had the water it needed.</p>"
+  },
+  {
+   "h": "Repair",
+   "html": "<p>We replaced the control board on the same day, and the job was completed.</p>"
+  },
+  {
+   "h": "Warning signs of a fill problem",
+   "html": "<ul class=\"list\">\n<li>Clothes come out with dry patches or detergent residue</li>\n<li>The water level looks much lower than it used to for the same load</li>\n<li>The washer pauses during fill and then moves on to agitating anyway</li>\n<li>Rinse water barely covers the load</li>\n<li>The washer fills normally on some cycles but not on others</li>\n</ul>"
+  },
+  {
+   "h": "Worth fixing?",
+   "html": "<p>For a top-loader that otherwise washes, drains and spins well, a control board repair is usually a sensible choice. It replaces one component and leaves the motor, tub and suspension, which are often in good condition, in place. Our technician can look over those parts during the visit so you know what condition the rest of the washer is in before deciding.</p>"
+  },
+  {
+   "h": "Quick checks at home",
+   "html": "<ol class=\"list\">\n<li>Open both faucets behind the washer all the way.</li>\n<li>Check the fill hoses for kinks, especially if the washer was moved recently.</li>\n<li>With the faucets off, unscrew the hoses and look for debris in the small inlet screens.</li>\n<li>Try a different cycle or water level setting to see if the fill changes.</li>\n</ol>\n<p>If your washer still stops filling early, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. We serve Dublin and the rest of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "Water came in for a while, then stopped well short of a full fill. The control board was replaced.",
+ "published": "2026-12-16",
+ "seo_title": "Whirlpool Washer Only Partially Fills | Dublin, OH",
+ "card_title": "Whirlpool Washer Stops Filling Halfway",
+ "repair_date": "2026-12-02",
+ "product_name": "Whirlpool WTW4816FW2 top-load washer"
+}
