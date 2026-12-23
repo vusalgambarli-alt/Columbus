@@ -1,0 +1,64 @@
+{
+ "ref": "be046316402b1e307efa9624e3d64a4082ad54d2640e8d2af6375c96883a987d",
+ "zip": "43137",
+ "city": "Lockbourne",
+ "desc": "A Whirlpool WTW5057LW0 top-load washer in Lockbourne stopped running. Our technician replaced the control board and the shifter.",
+ "slug": "whirlpool-wtw5057lw0-washer-not-running-lockbourne",
+ "brand": "Whirlpool",
+ "model": "WTW5057LW0",
+ "short": "Whirlpool washer not running",
+ "title": "Whirlpool 2-in-1 Agitator Washer Not Running (WTW5057LW0, Lockbourne, OH)",
+ "photos": [
+  {
+   "alt": "White Whirlpool top-load washer with a glass lid and black control panel in a Lockbourne, Ohio laundry room",
+   "file": "whirlpool-wtw5057lw0-washer-lockbourne.webp",
+   "cover": true,
+   "caption": "The customer's Whirlpool washer, photographed by our technician on site.",
+   "card_alt": "Whirlpool top-load washer repaired in Lockbourne, OH",
+   "crm_attachment": "3718e8c8-152d-492c-99c7-1390c1519402"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "Why we were called",
+   "html": "<p>A homeowner in Lockbourne reached out because their Whirlpool top-load washer was not running. A washer that will not run brings the whole laundry routine to a stop, so they wanted it looked at quickly.</p>\n{photo:0}"
+  },
+  {
+   "h": "The washer on site",
+   "html": "<p>It was a Whirlpool <strong>WTW5057LW0</strong>: a white top-loader with a glass lid, a black control panel and Whirlpool's 2-in-1 removable agitator, which lets the owner choose between an agitator and an open wash plate.</p>"
+  },
+  {
+   "h": "Two parts that work as a team",
+   "html": "<p>On many current Whirlpool top-loaders, two parts decide what the washer does at every step. The <strong>control board</strong> is the brain: it runs the cycle, reads the lid lock and sensors, and powers the motor. The <strong>shifter</strong>, mounted at the bottom of the washer near the motor, is the gearbox switch: it moves the drive between agitate mode and spin mode on command from the board.</p><p>If the board fails, the washer may not start at all. If the shifter fails, the board can tell the washer to agitate or spin, but the drive never changes into the right mode, and the cycle stalls or ends with an error. When both are involved, the washer can simply appear dead in the middle of a load.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician tested the washer and found that both the <strong>control board</strong> and the <strong>shifter</strong> needed to be replaced to get it running again.</p>"
+  },
+  {
+   "h": "How it was fixed",
+   "html": "<p>The parts were ordered for this model. On the return visit we replaced the control board and the shifter, and the job was completed.</p>"
+  },
+  {
+   "h": "Symptoms worth paying attention to",
+   "html": "<ul class=\"list\">\n<li>The washer fills but does not agitate, or agitates but never spins</li>\n<li>Repeated clicking from under the washer as it tries to change modes</li>\n<li>The cycle stops partway with lights blinking</li>\n<li>Buttons respond, but nothing moves inside the tub</li>\n<li>The washer stops running completely after a few weeks of odd behavior</li>\n</ul>"
+  },
+  {
+   "h": "Does repair make sense?",
+   "html": "<p>This repair involved two parts, so it is fair to ask. For a newer washer like the WTW5057, the answer is usually yes: the tub, motor, suspension and cabinet are still young, and the cost of a board and shifter is well below a new washer with installation and haul-away. We always give a clear price before replacing parts, so you can make the call.</p>"
+  },
+  {
+   "h": "Things to try before booking",
+   "html": "<ol class=\"list\">\n<li>Confirm the outlet has power and the breaker has not tripped.</li>\n<li>Close the lid firmly. These washers will not run or spin with the lid unlatched.</li>\n<li>Unplug the washer for a full minute to reset the controls, then start a Drain &amp; Spin cycle.</li>\n<li>Write down any blinking lights or codes; they help our technician diagnose faster.</li>\n</ol>\n<p>If your washer still won't run, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. We serve Lockbourne and all of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "The washer stopped running. It needed a new control board and a new shifter.",
+ "published": "2026-12-18",
+ "seo_title": "Whirlpool Washer Not Running | Lockbourne, OH",
+ "card_title": "Whirlpool Washer Won't Run",
+ "repair_date": "2026-11-26",
+ "product_name": "Whirlpool WTW5057LW0 top-load washer"
+}
