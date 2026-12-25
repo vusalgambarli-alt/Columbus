@@ -15,7 +15,9 @@
    "cover": true,
    "caption": "The GE washer opened up for service, with the top panel raised and the door finally open.",
    "card_alt": "GE front-load washer under repair in Reynoldsburg, OH",
-   "crm_attachment": "df4d1249-4859-4668-933f-0e055845001d"
+   "crm_attachment": "df4d1249-4859-4668-933f-0e055845001d",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "GE Appliances label inside the washer door showing model GFW550SSN5WW",
@@ -35,7 +37,9 @@
    ],
    "file": "ge-gfw550ssn5ww-model-label.webp",
    "caption": "Model label behind the door. Serial number and QR code blurred.",
-   "crm_attachment": "2a731962-69b6-4449-bed3-c9aeb7efda6d"
+   "crm_attachment": "2a731962-69b6-4449-bed3-c9aeb7efda6d",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": true,
