@@ -1,0 +1,84 @@
+{
+ "ref": "11285650b6dba61efb13266774537ed3271180672131c78d5098f303f082207b",
+ "zip": "43068",
+ "city": "Reynoldsburg",
+ "desc": "A GE GFW550SSN5WW front-load washer in Reynoldsburg kept its door locked with wet clothes inside. The fix: drain pump and hose, door lock and inverter board.",
+ "slug": "ge-front-load-washer-door-locked-clothes-inside-reynoldsburg",
+ "brand": "GE",
+ "model": "GFW550SSN5WW",
+ "short": "GE washer door locked",
+ "title": "GE Front-Load Washer Door Locked With Clothes Inside (Reynoldsburg, OH)",
+ "photos": [
+  {
+   "alt": "GE front-load washer with the top panel lifted and the door open, laundry in the drum, in a Reynoldsburg laundry room",
+   "file": "ge-gfw550-front-load-washer-reynoldsburg.webp",
+   "cover": true,
+   "caption": "The GE washer opened up for service, with the top panel raised and the door finally open.",
+   "card_alt": "GE front-load washer under repair in Reynoldsburg, OH",
+   "crm_attachment": "df4d1249-4859-4668-933f-0e055845001d"
+  },
+  {
+   "alt": "GE Appliances label inside the washer door showing model GFW550SSN5WW",
+   "blur": [
+    [
+     0.13,
+     0.49,
+     0.5,
+     0.575
+    ],
+    [
+     0.53,
+     0.42,
+     0.74,
+     0.58
+    ]
+   ],
+   "file": "ge-gfw550ssn5ww-model-label.webp",
+   "caption": "Model label behind the door. Serial number and QR code blurred.",
+   "crm_attachment": "2a731962-69b6-4449-bed3-c9aeb7efda6d"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "A load of laundry held hostage",
+   "html": "<p>A homeowner in Reynoldsburg called us because their GE front-load washer had locked its door and would not let go. There was a load of clothes inside, and the usual trick of unplugging the washer for a while did nothing. The door stayed locked.</p><p>This is one of the more stressful washer problems, because you can't simply walk away from it. Wet laundry starts to smell within a day, and forcing a front-load door can break the handle, the latch or the hinge.</p>{photo:0}"
+  },
+  {
+   "h": "The washer",
+   "html": "<p>The machine was a GE <strong>GFW550SSN5WW</strong>, a white front-load washer with a blue door boot. The model number is printed on the label just inside the door opening.</p>{photo:1}"
+  },
+  {
+   "h": "Why a front-loader keeps its door shut",
+   "html": "<p>A front-load washer locks the door as soon as a cycle starts, because the water level sits above the bottom of the door opening. The control only releases the lock when it believes it is safe: the tub has drained, the drum has stopped turning and the door lock reports back that everything is in order.</p><p>That means a locked door is often a symptom rather than the problem itself. If the washer can't drain, or the control can't confirm the drum has stopped, or the lock mechanism itself fails, the door stays shut. Unplugging helps when the control simply got confused. When it doesn't help, something in that chain is failing.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician checked the washer on the first visit and found that more than one part in that chain needed attention. The repair called for a new <strong>drain pump and hose assembly</strong>, a new <strong>door lock</strong> and a new <strong>inverter</strong>, the board that drives the washer's motor. Parts were ordered for this washer.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>On the return visit our technician replaced the drain pump and hose assembly, the door lock and the inverter, then restarted the control board. The job was completed and the customer signed off on the work.</p>"
+  },
+  {
+   "h": "Warning signs worth noticing early",
+   "html": "<ul class=\"list\"><li>Water left in the drum or a slow, noisy drain at the end of a cycle.</li><li>The washer pauses for a long time before the door unlocks.</li><li>A clicking from the door area as the lock tries to engage or release.</li><li>The drum spins weakly, or the washer stops mid-cycle and needs a restart.</li><li>Error codes that clear after unplugging but come back.</li></ul><p>None of these on its own means a big repair, but they are worth having checked before the washer locks up with a full load inside.</p>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>With several parts involved, it's fair to ask. In this case the drum, the bearings and the cabinet were not part of the repair; the work was on the pump, the lock and the motor drive. On a washer whose tub and drum are in good shape, replacing those parts is usually a sensible way to keep it running. Our technicians explain what they found and what it will take before any parts are ordered, so you can decide.</p>"
+  },
+  {
+   "h": "If your front-loader won't open",
+   "html": "<ol class=\"list\"><li>Wait a few minutes after the cycle ends. Some washers hold the lock briefly while the drum slows down.</li><li>Turn the washer off, unplug it for a minute or two and plug it back in.</li><li>If there's water in the drum, the washer has not drained. Don't force the door.</li><li>Check your manual for a manual release. Many models have one behind the lower front panel, near the pump filter, but be ready for water when you open that area.</li></ol><p>If the door still won't release, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians cover Reynoldsburg and all of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "Unplugging the washer didn't release the door. It needed a drain pump and hose, a new door lock and an inverter board.",
+ "published": "2026-12-25",
+ "seo_title": "GE Washer Door Won't Unlock (GFW550SSN5WW) | Reynoldsburg, OH",
+ "card_title": "Door Stayed Locked, Laundry Stuck Inside",
+ "repair_date": "2026-12-09",
+ "product_name": "GE GFW550SSN5WW front-load washer"
+}
