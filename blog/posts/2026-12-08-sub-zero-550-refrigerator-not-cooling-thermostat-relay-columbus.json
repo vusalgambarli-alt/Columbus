@@ -15,7 +15,9 @@
    "cover": true,
    "caption": "The fresh-food side of the built-in Sub-Zero during the visit.",
    "card_alt": "Built-in Sub-Zero refrigerator in Columbus, OH",
-   "crm_attachment": "3afe40bf-6880-47c9-a3d1-b6cdf25b056f"
+   "crm_attachment": "3afe40bf-6880-47c9-a3d1-b6cdf25b056f",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Sub-Zero Freezer Co. rating label inside the door frame showing model 550",
@@ -29,7 +31,9 @@
    ],
    "file": "sub-zero-550-rating-label.webp",
    "caption": "The rating plate in the door frame. Serial number blurred.",
-   "crm_attachment": "f9035206-31d6-4f69-bca4-7888d9c1c4cc"
+   "crm_attachment": "f9035206-31d6-4f69-bca4-7888d9c1c4cc",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": true,
