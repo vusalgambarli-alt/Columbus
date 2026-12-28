@@ -60,7 +60,14 @@ for f in sorted(glob.glob('blog/posts/*.json')):
         print('skip (no photo yet):', f)
         continue
     POSTS.append(P)
-POSTS.sort(key=lambda P: (P['repair_date'], P['slug']), reverse=True)
+# Newest PUBLISHED first (owners, Dec 27 2026): a post published today goes to the top of the list even if the
+# repair was weeks ago, and its card shows the publish date. A post with a future publish date keeps its repair date.
+def _list_date(P):
+    pub = str(P.get('published') or '')
+    return pub if pub and pub <= str(datetime.date.today()) else P['repair_date']
+
+
+POSTS.sort(key=lambda P: (_list_date(P), P['repair_date'], P['slug']), reverse=True)
 
 
 def _figure(x):
@@ -122,7 +129,7 @@ def _cover(P):
 
 cards = ''.join(
     f'<a class="post-card" href="/blog/{P["slug"]}/"><div class="post-thumb"><img src="/blog/img/{_cover(P)["file"]}" alt="{e(_cover(P).get("card_alt", _cover(P)["alt"]))}" loading="lazy"></div>'
-    f'<div class="post-body"><div class="post-meta">{_short_date(P["repair_date"])} · {e(P["city"])}, OH · {e(P["appliance"])}</div>'
+    f'<div class="post-body"><div class="post-meta">{_short_date(_list_date(P))} · {e(P["city"])}, OH · {e(P["appliance"])}</div>'
     f'<h3>{e(P["card_title"])}</h3><p>{e(P["card_text"])}</p><span class="post-more">Read the repair →</span></div></a>\n'
     for P in POSTS)
 hub = f'''<section><div class="container">
