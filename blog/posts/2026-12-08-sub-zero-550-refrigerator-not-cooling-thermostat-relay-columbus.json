@@ -1,0 +1,78 @@
+{
+ "ref": "de0a4919515fb0c96e1b6b264eb07d4c39553e9df1e966ac2e33af02bfcb7f43",
+ "zip": "43220",
+ "city": "Columbus",
+ "desc": "A built-in Sub-Zero 550 refrigerator in Columbus stopped cooling. Our technician replaced the thermostat and the compressor start relay instead of the compressor.",
+ "slug": "sub-zero-550-refrigerator-not-cooling-thermostat-relay-columbus",
+ "brand": "Sub-Zero",
+ "model": "550",
+ "short": "Sub-Zero 550 not cooling",
+ "title": "Classic Sub-Zero 550 Refrigerator Not Cooling: Thermostat and Start Relay (Columbus, OH)",
+ "photos": [
+  {
+   "alt": "Open fresh-food section of a built-in Sub-Zero refrigerator with shelves, crisper drawers and wood panel below, in Columbus, Ohio",
+   "file": "sub-zero-550-refrigerator-columbus.webp",
+   "cover": true,
+   "caption": "The fresh-food side of the built-in Sub-Zero during the visit.",
+   "card_alt": "Built-in Sub-Zero refrigerator in Columbus, OH",
+   "crm_attachment": "3afe40bf-6880-47c9-a3d1-b6cdf25b056f"
+  },
+  {
+   "alt": "Sub-Zero Freezer Co. rating label inside the door frame showing model 550",
+   "blur": [
+    [
+     0.42,
+     0.32,
+     0.54,
+     0.78
+    ]
+   ],
+   "file": "sub-zero-550-rating-label.webp",
+   "caption": "The rating plate in the door frame. Serial number blurred.",
+   "crm_attachment": "f9035206-31d6-4f69-bca4-7888d9c1c4cc"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "A built-in refrigerator that stopped cooling",
+   "html": "<p>A homeowner in Columbus called us because their built-in Sub-Zero refrigerator was not cooling. With a fridge built into the cabinetry, \"just get a new one\" is not a simple answer: a replacement has to fit the opening, and these units are a big investment. So it matters to find out exactly what failed.</p>{photo:0}"
+  },
+  {
+   "h": "The refrigerator",
+   "html": "<p>The rating plate inside the door frame shows a Sub-Zero <strong>model 550</strong>, the classic built-in side-by-side, with a manufacture date of August 1988. Sub-Zero units from that era were designed to be repaired, and many are still in service decades later.</p>{photo:1}"
+  },
+  {
+   "h": "Not every warm refrigerator needs a compressor",
+   "html": "<p>When a refrigerator stops cooling, the compressor gets blamed first. Sometimes that is right. But the compressor depends on smaller parts to run at all. The <strong>thermostat</strong> (the cold control) decides when the system should cool, and the <strong>start relay</strong> gives the compressor the boost it needs to start. If either one fails, the compressor sits idle even though it may be perfectly healthy, and the fridge slowly warms up.</p><p>Those parts cost a fraction of a compressor job, which is why a careful technician checks them before recommending the expensive repair.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>After testing the system, our technician recommended replacing the <strong>thermostat</strong> and the <strong>start relay</strong>, then testing the refrigerator to confirm normal operation. He was upfront with the customer that a compressor replacement would only come into play if the refrigerator still did not run properly after those parts. The parts were ordered for this unit.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>On the return visit the thermostat and start relay were installed and the refrigerator was tested. The job was completed with those two parts, without going on to a compressor replacement.</p>"
+  },
+  {
+   "h": "Clues that point to a control or relay problem",
+   "html": "<ul class=\"list\"><li>The fridge warms up, but you don't hear the compressor running at all.</li><li>A click from the back or bottom every few minutes, followed by silence.</li><li>The compressor starts for a moment, then shuts off again.</li><li>Turning the cold control changes nothing.</li><li>Lights and fans work, but the temperature keeps climbing.</li></ul><p>These signs don't prove which part has failed, but they are a good reason to test the starting parts before replacing anything major.</p>"
+  },
+  {
+   "h": "Is an older built-in worth repairing?",
+   "html": "<p>For many built-in refrigerators, yes. The cabinet, the doors and the insulation of a unit like this are built to last, and a new built-in that fits the same space costs many times more than a typical repair. The honest answer depends on what failed: a thermostat and relay are a modest repair, while a sealed-system job is a bigger decision. Our technicians explain both paths before any parts are ordered.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\"><li>Make sure the cold control has not been turned off or down by accident.</li><li>Look at the condenser area for heavy dust or blocked airflow, and clear anything stored in front of the grille.</li><li>Listen near the bottom or top of the unit: is the compressor running, or only clicking?</li><li>Keep the doors closed while you wait for service, and move the most perishable food to a cooler.</li></ol><p>If your refrigerator still isn't cooling, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. We work on built-in and standard refrigerators across Columbus and Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "Before talking about a compressor, our technician tested the cheaper parts that start it: the thermostat and the start relay.",
+ "published": "2026-12-28",
+ "seo_title": "Sub-Zero 550 Refrigerator Not Cooling | Columbus, OH Repair",
+ "card_title": "An Older Sub-Zero Stopped Cooling",
+ "repair_date": "2026-12-08",
+ "product_name": "Sub-Zero 550 built-in side-by-side refrigerator"
+}
