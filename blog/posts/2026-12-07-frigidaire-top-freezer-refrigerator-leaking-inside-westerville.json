@@ -1,0 +1,76 @@
+{
+ "ref": "9a27a46939e997182a19ff2ee66ef1ddc216b6382f6352a7507ce5467faf059c",
+ "zip": "43081",
+ "city": "Westerville",
+ "desc": "Water was collecting inside a Frigidaire LFHT2117LW8 top-freezer refrigerator in Westerville. The cause was a clogged defrost drain line, cleared and flushed on the spot.",
+ "slug": "frigidaire-top-freezer-refrigerator-leaking-inside-westerville",
+ "brand": "Frigidaire",
+ "model": "LFHT2117LW8",
+ "short": "Frigidaire fridge leaking inside",
+ "title": "Frigidaire Refrigerator Leaking Water Inside: Clogged Defrost Drain (Westerville, OH)",
+ "photos": [
+  {
+   "alt": "Electrolux Home Products rating label inside a Frigidaire refrigerator showing model LFHT2117LW8",
+   "blur": [
+    [
+     0.02,
+     0.18,
+     0.56,
+     0.26
+    ]
+   ],
+   "file": "frigidaire-lfht2117lw8-label-westerville.webp",
+   "cover": true,
+   "caption": "The rating label inside the refrigerator. Serial number blurred.",
+   "card_alt": "Frigidaire refrigerator rating label, Westerville, OH",
+   "crm_attachment": "1810b6b5-0348-42f4-aa04-395d38dc0e68"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "Water inside the refrigerator",
+   "html": "<p>A homeowner in Westerville called us about their Frigidaire refrigerator leaking water inside the cabinet. Water inside a fridge is more than a nuisance: it soaks into food packaging, freezes into sheets under the crispers, and can eventually run out onto the floor.</p>"
+  },
+  {
+   "h": "The refrigerator",
+   "html": "<p>The label inside identifies it as a Frigidaire <strong>LFHT2117LW8</strong>, a white top-freezer refrigerator built by Electrolux, with a manufacture date of December 2012.</p>{photo:0}"
+  },
+  {
+   "h": "Where defrost water is supposed to go",
+   "html": "<p>Frost-free refrigerators melt the frost off their cooling coil several times a day. That melt water runs into a trough under the coil and down a <strong>defrost drain line</strong> to a drain pan near the compressor, where warm air evaporates it. You never see it when everything is working.</p><p>If the drain opening or the tube gets blocked, the water has nowhere to go. It backs up and spills over, often into the fresh-food section, or it freezes at the bottom of the freezer and builds up layer by layer.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician inspected the refrigerator and found the <strong>defrost drain line clogged</strong>. That blockage was the reason water was ending up inside the cabinet instead of in the drain pan.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>He cleared the drain line and removed the debris and blockage that had built up in it, then flushed the drain system so water could run freely again. He confirmed that water was draining correctly into the drain pan, tested the refrigerator for proper operation and confirmed the leak was resolved. No new parts were needed for this repair.</p>"
+  },
+  {
+   "h": "How a blocked drain shows up",
+   "html": "<ul class=\"list\"><li>A puddle under the crisper drawers or on the bottom shelf.</li><li>A sheet of ice on the freezer floor that keeps growing.</li><li>Water dripping from the back wall of the fresh-food section.</li><li>Damp spots on the floor in front of the fridge, especially after a defrost cycle.</li><li>A musty smell inside, from water that sits.</li></ul>"
+  },
+  {
+   "h": "Why drains clog, and why they come back",
+   "html": "<p>Food particles, small bits of packaging and the slow growth of slime in the tube are common causes. Ice can also form in the drain when the freezer area around it runs very cold. Clearing the blockage solves the leak, but a little care keeps it from returning: wipe up spills in the freezer promptly, keep food from pressing against the back wall where the drain sits, and don't let frost or ice build up around the drain opening.</p>"
+  },
+  {
+   "h": "Is it worth a service call?",
+   "html": "<p>For a leak like this, yes, and usually it is one of the simpler refrigerator repairs. The real risk is in ignoring it: repeated overflow can crack the plastic liner, ruin flooring and hide another problem. A technician can tell quickly whether the water comes from the defrost drain, the water supply line, the door seals or something else, and fix the right thing.</p>"
+  },
+  {
+   "h": "Before you schedule",
+   "html": "<ol class=\"list\"><li>Check that the refrigerator is level side to side and tilts slightly back, so water flows toward the drain.</li><li>Look for spilled drinks or melting ice from the freezer that may explain the water.</li><li>Inspect the door gaskets for gaps that let warm air in and create extra frost.</li><li>If you have an ice maker or water dispenser, check behind the fridge for a wet supply line.</li></ol><p>Still finding water inside? Call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians serve Westerville and the rest of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "A top-freezer Frigidaire was leaking inside. No parts were needed: the defrost drain was blocked.",
+ "published": "2026-12-30",
+ "seo_title": "Frigidaire Fridge Leaking Inside (LFHT2117LW8) | Westerville, OH",
+ "card_title": "Water Where It Shouldn't Be",
+ "repair_date": "2026-12-07",
+ "product_name": "Frigidaire LFHT2117LW8 top-freezer refrigerator"
+}
