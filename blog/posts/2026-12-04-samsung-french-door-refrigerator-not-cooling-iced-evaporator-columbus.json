@@ -1,0 +1,78 @@
+{
+ "ref": "54723b46535255eb77fa6a866db8bad553ebed2b15acfb26b279240e7acbdb11",
+ "zip": "43207",
+ "city": "Columbus",
+ "desc": "A Samsung RF27T5201SR French-door refrigerator in Columbus stopped cooling. Ice had packed the evaporator and drain; we defrosted it, cleared the drain and replaced the fan motor.",
+ "slug": "samsung-french-door-refrigerator-not-cooling-iced-evaporator-columbus",
+ "brand": "Samsung",
+ "model": "RF27T5201SR",
+ "short": "Samsung fridge not cooling",
+ "title": "Samsung French-Door Refrigerator Not Cooling: Iced-Up Evaporator and Fan Motor (Columbus, OH)",
+ "photos": [
+  {
+   "alt": "Samsung refrigerator labels inside the cabinet showing model code RF27T5201SR/AA",
+   "blur": [
+    [
+     0.53,
+     0.15,
+     0.89,
+     0.26
+    ],
+    [
+     0.67,
+     0.4,
+     0.83,
+     0.51
+    ]
+   ],
+   "file": "samsung-rf27t5201sr-label-columbus.webp",
+   "cover": true,
+   "caption": "Model label inside the refrigerator. Serial number, barcode and QR code blurred.",
+   "card_alt": "Samsung RF27T5201SR refrigerator label, Columbus, OH",
+   "crm_attachment": "e072699c-110e-4be3-b716-3cc0ca860fe4"
+  }
+ ],
+ "own_cta": true,
+ "related": [],
+ "sections": [
+  {
+   "h": "Not cooling, but the freezer still running",
+   "html": "<p>A homeowner in Columbus called us because their Samsung French-door refrigerator was not cooling. In a refrigerator like this, a warm fresh-food section is often a sign that cold air is being made but is not getting where it needs to go.</p>"
+  },
+  {
+   "h": "The refrigerator",
+   "html": "<p>The label inside the cabinet shows model code <strong>RF27T5201SR/AA</strong>, a stainless Samsung French-door refrigerator with a bottom freezer drawer and an external ice and water dispenser. The rating plate lists a manufacture date of March 2021.</p>{photo:0}"
+  },
+  {
+   "h": "How cold air moves in this design",
+   "html": "<p>The cooling happens at the <strong>evaporator</strong>, a coil hidden behind a panel. An <strong>evaporator fan</strong> pulls air across that coil and pushes it into the cabinet. Several times a day a heater melts the frost off the coil, and the water runs down a drain.</p><p>If the drain freezes or clogs, the melt water stays put and refreezes. Each defrost adds a little more, until the coil is buried in ice. Air can't pass through solid ice, and a fan whose blades run into ice or whose motor is failing can't push air either. The result is a refrigerator that feels warm while the compressor keeps running.</p>"
+  },
+  {
+   "h": "What our technician found and did",
+   "html": "<p>Our technician found ice built up on the evaporator coils, in the drain area and on the surrounding parts, along with a <strong>clogged drain line</strong>. The <strong>evaporator fan motor assembly</strong> needed to be replaced.</p><p>In the same visit he:</p><ul class=\"list\"><li>removed and replaced the evaporator fan motor assembly,</li><li>cleared the clogged drain line so defrost water can drain properly instead of collecting,</li><li>fully defrosted the unit and removed all the ice from the evaporator coils, the drain area and the components around them,</li><li>reassembled the refrigerator and checked fan operation, airflow and drainage.</li></ul>"
+  },
+  {
+   "h": "Signs you may have the same problem",
+   "html": "<ul class=\"list\"><li>The fresh-food side is warm, while the freezer is colder or still working.</li><li>A buzzing, scraping or clicking noise from inside, where a fan is hitting ice.</li><li>Frost or ice visible on the back panel of the freezer.</li><li>Water on the freezer floor or under the crisper drawers.</li><li>The problem goes away for a few days after a power-off, then comes back.</li></ul>"
+  },
+  {
+   "h": "Why a manual defrost alone often isn't enough",
+   "html": "<p>Unplugging the refrigerator for a day can melt the ice and bring the cooling back for a while, which is useful in an emergency. But if the drain is still blocked or the fan motor is failing, the ice simply builds up again. A lasting fix deals with the cause as well as the ice, which is why the drain and the fan were addressed together on this job.</p>"
+  },
+  {
+   "h": "Worth repairing?",
+   "html": "<p>On a refrigerator of this age, a fan motor and drain service is usually a reasonable repair. The sealed system, the compressor and the electronics were not part of this job, and those are the expensive components. Our technicians tell you what they find before starting, so you can weigh the repair against replacement with real numbers.</p>"
+  },
+  {
+   "h": "What you can do before we arrive",
+   "html": "<ol class=\"list\"><li>Make sure nothing is blocking the air vents inside the fresh-food section or the freezer.</li><li>Check that the doors close fully and the gaskets seal; a door left ajar speeds up icing.</li><li>Move the most perishable food to a cooler or to the freezer drawer if it is still cold.</li><li>Note any noises or water you've seen; it helps the diagnosis.</li></ol><p>If your refrigerator isn't keeping cold, call Proliance Appliance Repair at <a href=\"tel:+13802208093\">(380) 220-8093</a>. Our technicians cover Columbus and all of Greater Columbus.</p>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "The fridge section warmed up because ice had choked the evaporator. A new fan motor, a cleared drain and a full defrost fixed it in one visit.",
+ "published": "2027-01-01",
+ "seo_title": "Samsung RF27T5201SR Not Cooling | Columbus, OH Fridge Repair",
+ "card_title": "Ice Where the Cold Air Should Flow",
+ "repair_date": "2026-12-04",
+ "product_name": "Samsung RF27T5201SR French-door refrigerator"
+}
